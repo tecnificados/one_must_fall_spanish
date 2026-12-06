@@ -1,13 +1,13 @@
 # Plan de traducción de One Must Fall 2097
 
-El objetivo es jugar al original de DOS en DOSBox con los textos en español de España. El juego ya arranca en esta instalación. Cada fase entregará un bloque que se pueda revisar en el juego antes de seguir con el siguiente. La [investigación técnica](INVESTIGACION_TRADUCCION.md) recoge las comprobaciones sobre los archivos y el método propuesto.
+El objetivo es jugar al original de DOS en español de España. La primera pasada cubre todos los textos extraídos de `ENGLISH.DAT`, con entregas jugables por lotes para que el usuario pueda empezar a revisarlos mientras avanza la traducción. Los textos propios de los torneos y de otros recursos se incorporan conforme se localicen. La [investigación técnica](INVESTIGACION_TRADUCCION.md) recoge las comprobaciones sobre los archivos.
 
 ## Fases
 
 | Fase | Trabajo y entregable | Criterio de cierre |
 | --- | --- | --- |
-| 0. Preparación | Identificar la versión en pantalla, registrar las huellas de los archivos, preparar una copia de trabajo y hacer un inventario por recurso y pantalla. | La copia arranca en DOSBox y hay un mapa inicial de los textos, con los de origen incierto marcados para investigar. |
-| 1. Prueba técnica | Preparar un lector y un generador del `ENGLISH.DAT` local. Probar un rótulo corto, un texto de ayuda con formato y el repertorio español en las dos fuentes. | Una reconstrucción sin cambios coincide byte a byte. La variante de prueba arranca, muestra las cadenas en su sitio y permite restaurar el original. Queda registrada la correspondencia entre caracteres, bytes y glifos. |
+| 0. Preparación | Identificar la versión y el origen de la instalación, registrar las huellas de los archivos, preparar una copia de trabajo y hacer un inventario por recurso y pantalla. | La copia arranca en DOSBox y hay un mapa inicial de los textos, con los de origen incierto marcados para investigar. |
+| 1. Prueba técnica | Compilar el catálogo CSV en un `ENGLISH.DAT` de prueba. Preparar una variante con menús y una página corta de ayuda para probar el formato y los caracteres españoles en las dos fuentes. | Una reconstrucción sin cambios coincide byte a byte. El usuario comprueba la variante en pantalla y se verifica la restauración del original en la copia. Queda registrada la correspondencia entre caracteres, bytes y glifos. |
 | 2. Interfaz y combate | Traducir menús, opciones, selección de piloto y robot, mensajes de combate, resultados y marcadores visibles. Fijar el glosario con este primer lote. | Se recorren los menús y se juega una partida hasta los resultados. Se revisan cortes, alineación, indicadores y valores variables. |
 | 3. Ayuda y controles | Traducir la ayuda integrada, instrucciones, movimientos y consejos. | Se revisan todas las páginas en pantalla, con sus saltos de línea, formato y referencias a teclas. |
 | 4. Arcade y narrativa | Traducir biografías, diálogos, noticias y finales que aparezcan durante el modo arcade. | Se comprueban las variantes accesibles y se registra cómo activar cada escena. Las que queden sin reproducir figuran como pendientes. |
@@ -15,17 +15,28 @@ El objetivo es jugar al original de DOS en DOSBox con los textos en español de 
 | 6. Textos restantes | Rastrear el inglés que quede visible. Inventariar por separado la configuración externa, el multijugador en red, los manuales y el texto dibujado en imágenes. Acordar qué utilidades y documentación se incorporan. | Cada texto residual queda localizado y resuelto o registrado con su alcance y motivo. |
 | 7. Prueba final y entrega | Generar el paquete para la edición validada, con instrucciones de instalación y restauración, lista de archivos y registro de cobertura. | Se instala sobre una copia limpia y se repiten las rutas principales en DOSBox. Se verifican las huellas de los archivos restaurados. |
 
+## Seguimiento
+
+La [tabla de progreso](PROGRESO_TRADUCCION.csv) recoge el estado de las fases 0 a 7. Las fases 0 y 1 están cerradas y las fases 2 a 7 están pendientes.
+
+La instalación de referencia es la versión 2.1 para DOS, descargada de [DOS Games](https://dosgames.com/game/one-must-fall-2097) según el usuario. El [inventario inicial](INVENTARIO_TEXTOS.csv) recoge las rutas, los recursos y los índices de búsqueda. Se observaron el selector de arranque, el logotipo inicial y el menú principal. El menú principal se cotejó con las entradas 248 a 257 y mostró «SALIR» al arrancar `FILE0001.EXE nosetup` desde la copia de prueba. La revisión de opciones, ayuda, partida hasta resultados y selección y taller de torneos se hará con los lotes que incluyan sus textos.
+
+Codex traduce el catálogo, prepara cada versión jugable y documenta las pantallas modificadas y su ruta de acceso. El usuario comprueba los textos en DOSBox e indica la pantalla y el texto visible cuando encuentre una incidencia. Codex localiza la entrada, corrige el catálogo, regenera el lote y actualiza la tabla con lo comprobado y lo pendiente.
+
 ## Estado de la prueba técnica
 
 - Reconstrucción sin cambios de `ENGLISH.DAT` verificada byte a byte.
 - Arranque de `prueba_translate` mediante `run_translate.bat` confirmado por el usuario en DOSBox Staging. El menú principal muestra «SALIR» en lugar de «QUIT».
-- Queda pendiente probar un texto de ayuda con formato, comprobar los caracteres españoles en ambas fuentes y verificar la restauración.
+- El primer lote generado desde el CSV incluye el menú principal y la primera página de ayuda. El usuario confirmó en DOSBox que los rótulos acentuados del menú se ven bien tras corregir su alineación. La captura de la primera página de ayuda mostró que el texto cabe en el marco.
+- El usuario confirmó que los caracteres españoles se leen en ambos tamaños en la ayuda corregida. El trazo de las tildes es visible sobre las letras, aunque cuesta distinguir su forma.
+- El usuario confirmó que la ayuda avanza a la segunda página. Esa página sigue en inglés y se traducirá en el lote de ayuda.
+- El usuario confirmó que [restore.bat](../restore.bat) devolvió el juego al inglés y que «QUIT» volvió a aparecer en pantalla. El primer intento de volver al castellano dejó un archivo temporal de la fuente grande y el idioma seguía en inglés. Al repetir [backToTheTranslation.bat](../backToTheTranslation.bat) con DOSBox cerrado se verificaron los tres recursos generados y la entrada «SALIR». El BAT deja visible el error si falla la compilación.
+
+El siguiente lote parte de los rótulos del menú ya revisados. La fase 2 queda pendiente hasta completar el resto de la interfaz y el combate y comprobar una partida hasta los resultados.
 
 ## Criterios de traducción y revisión
 
 - Usar español de España, con frases breves en la interfaz y un tono que conserve el registro y el humor de cada personaje. Mantener el título, los nombres propios y las siglas del juego como criterio inicial.
-- Trabajar en UTF-8 durante la edición. Registrar por entrada el recurso, el índice, la descripción, el original, la traducción, el contexto y el estado de revisión. Permitir que un lote parcial conserve el original en las entradas pendientes.
+- Editar en UTF-8 la columna **Castellano** del [catálogo de traducciones](TRADUCCIONES.csv). La primera columna conserva el inglés y el orden de las filas identifica el índice dentro de `ENGLISH.DAT`. Registrar el contexto y el estado de revisión en las notas de cada lote. Las entradas pendientes conservan el original al preparar lotes parciales.
 - Mantener el orden de las entradas y proteger parámetros, marcas de formato, terminadores y espacios significativos. Ajustar la redacción al ancho y alto reales de cada pantalla.
 - Cerrar cada lote con cambios revisables, una compilación para la copia de pruebas y una lista de pantallas revisadas en DOSBox. Registrar las incidencias y el procedimiento para volver al lote anterior.
-
-La entrega de esta etapa consiste únicamente en estos documentos. La preparación de la copia, las herramientas y la traducción empiezan en fases posteriores.

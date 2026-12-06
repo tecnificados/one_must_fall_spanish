@@ -10,7 +10,7 @@
 | `SETUP.INI` | Contiene `LANGUAGE="English"`, `LANG="1"` y `LNG="INT"`. Queda por comprobar cómo interviene cada campo en la selección de idioma. |
 | `NORTH_AM.TRN`, `KATUSHAI.TRN`, `WAR.TRN` y `WORLD.TRN` | Cuatro recursos locales de torneo. Sus textos se inventariarán junto con los del archivo de idioma. |
 
-La huella SHA-256 del archivo inglés inspeccionado es `42C5F40976C5ABC1D16190B9555336DF282F7DCA2C01C7B2DB2266DEF35EF349`. La presencia de `OMF21.EXE` da una pista sobre la edición. La versión efectiva queda por confirmar dentro del juego.
+La huella SHA-256 del archivo inglés inspeccionado es `42C5F40976C5ABC1D16190B9555336DF282F7DCA2C01C7B2DB2266DEF35EF349`. El usuario identifica la instalación como la versión 2.1 para DOS y señala [DOS Games](https://dosgames.com/game/one-must-fall-2097) como origen de la descarga. La instalación contiene `OMF21.EXE`.
 
 ## Extracción y reconstrucción del archivo de idioma
 
@@ -23,11 +23,31 @@ Una lectura de los binarios locales confirmó que los primeros desplazamientos a
 3. Convertir las traducciones a los bytes esperados por el juego. Si cambia la longitud de un bloque, volver a codificarlo desde su nueva longitud y recalcular los desplazamientos siguientes, incluida la entrada final. Comprobar que una reconstrucción sin traducción produce el mismo archivo.
 4. Probar primero con el nombre `ENGLISH.DAT` en una copia, manteniendo la selección inglesa. Así se puede comprobar la carga del contenido antes de investigar si el ejecutable admite un tercer idioma seleccionable.
 
+## Representación de los bloques en el CSV
+
+El [catálogo](TRADUCCIONES.csv) usa UTF-8 con BOM, punto y coma como separador y campos entre comillas. Exporta los 1.013 bloques de `ENGLISH.DAT` en orden, incluidos 15 bloques vacíos. La primera fila de datos corresponde al índice 0. El registro terminal de la tabla de desplazamientos carece de bloque de texto.
+
+Los saltos de línea se conservan dentro de las celdas. El byte `0x7F` se representa como `\x7F` y la barra inversa literal como `\\`. El catálogo conserva los sufijos presentes en el recurso. Por ejemplo, la entrada 257 pasa de `QUITa` a `SALIRa`, con su salto de línea final. DOSBox muestra «SALIR».
+
 ## Caracteres y comprobación en pantalla
 
-Los archivos de fuente contienen mapas de bits por posición de byte a partir de `0x20`. La fuente grande usa 8 filas por glifo y la pequeña 6. El formato de las fuentes no determina por sí solo la correspondencia con Unicode. Comparar los glifos con el alemán como referencia y probar `áéíóúüñ ÁÉÍÓÚÜÑ ¿¡` en pantallas que utilicen ambas fuentes. Confirmar qué bytes acepta el juego y si alguna rutina altera o reserva ciertos valores. Si faltan glifos, estudiar posiciones disponibles y comprobar que cualquier adaptación represente bien el español sin interferir con los caracteres que el juego ya usa. [Formato de las fuentes](https://www.omf2097.com/wiki/doku.php?id=openomf:font)
+El primer lote de prueba asigna `0xE0` a `0xEF` a los caracteres `áéíóúüñÁÉÍÓÚÜÑ¿¡`, en ese orden. El compilador genera ambos archivos de fuente a partir de los originales y sustituye solo esos glifos en la copia de prueba. El usuario comprobó el repertorio en ambos tamaños en la ayuda de DOSBox. Los caracteres son legibles y las tildes se ven sobre las letras, aunque cuesta distinguir su forma.
+
+Los archivos de fuente contienen mapas de bits por posición de byte a partir de `0x20`. La fuente grande usa 8 filas por glifo y la pequeña 6. Al generar caracteres con tilde, diéresis o virgulilla, el compilador conserva la fila inferior del glifo base. El usuario confirmó en el menú que el ajuste corrigió el desplazamiento de las letras acentuadas. [Formato de las fuentes](https://www.omf2097.com/wiki/doku.php?id=openomf:font)
 
 El volcado inglés muestra comandos de tamaño, ancho, color y espaciado. Mantener su sintaxis y revisar en DOSBox el ancho en píxeles, el número de líneas y la altura efectiva. Si un valor o nombre se inserta durante el juego, revisar también la variante más larga que se pueda reproducir. [Volcado de referencia de ENGLISH.DAT](https://www.omf2097.com/wiki/doku.php?id=omf2097:english.dat)
+
+## Restauración y recompilación
+
+[restore.bat](../restore.bat) copia `ENGLISH.DAT`, `GRAPHCHR.DAT` y `CHARSMAL.DAT` desde la raíz a `prueba_translate/` y compara cada destino byte a byte. El usuario verificó que el menú volvió a mostrar «QUIT». [backToTheTranslation.bat](../backToTheTranslation.bat) ejecuta el compilador con Python 3. Se comprobó que la recompilación reprodujo los tres recursos traducidos y que la entrada 257 volvió a contener `SALIRa`.
+
+Huellas SHA-256 del lote de prueba recompilado tras corregir la alineación.
+
+| Archivo en `prueba_translate/` | SHA-256 |
+| --- | --- |
+| `ENGLISH.DAT` | `15AD87D7E0930ED1C84E2EA76F45435CD057B4FC5CB7A7221FD6CCFA203E7136` |
+| `GRAPHCHR.DAT` | `EB71FE2751C4C6C83C207A7811D039A28E20AACC06883A315035A1D567592473` |
+| `CHARSMAL.DAT` | `C5091EA0CB3218704E596701BE6650C73CEB6571B0FDA14B35C1FBD614ACE4BC` |
 
 ## Recursos complementarios
 

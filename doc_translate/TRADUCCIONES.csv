@@ -1,0 +1,2414 @@
+﻿"Inglés";"Castellano"
+"{WIDTH 260}{CENTER OFF}
+{SIZE 8}{SHADOWS ON}{COLOR:YELLOW}One Must Fall 2097{COLOR:DEFAULT}
+
+{SIZE 6}{SPACING 7}   Welcome to One Must Fall 2097. If the thought of 90-foot-tall robots engineered to tear you to shreds makes you cower in fear, you'll love the ""Exit"" option.
+
+   But, if you're pumped up and ready for the fight of your life, we made this game for you! Prepare to kick robotic butt.
+
+   Read on to find out the inside scoop on OMF 2097 - the controls, the moves, the tournaments, playing tips, and more. While playing the game, you can press the F1 key at any time to bring up these instructions.
+
+   The on-disk manual is also jam-packed with even more tips. To view it, type ""HELPME"" from the DOS prompt.
+{CENTER ON}
+";"{WIDTH 260}{CENTER OFF}
+{SIZE 8}{SHADOWS ON}{COLOR:YELLOW}One Must Fall 2097{COLOR:DEFAULT}
+áéíóúüñ ÁÉÍÓÚÜÑ ¿¡
+
+{SIZE 6}{SPACING 7}   ¡Te damos la bienvenida a One Must Fall 2097! Si te asustan los robots de 27 metros diseñados para hacerte pedazos, te encantará la opción ""SALIR"".
+
+   Si buscas el combate de tu vida, este juego es para ti. ¡Prepárate para darles una paliza!
+
+   Aquí encontrarás los controles, movimientos, torneos y consejos de OMF 2097. Pulsa F1 durante la partida para consultar esta ayuda.
+
+   El manual del disco tiene más consejos. Para leerlo, escribe ""HELPME"" en DOS.
+
+áéíóúüñ ÁÉÍÓÚÜÑ ¿¡
+{CENTER ON}
+"
+"{CENTER OFF}
+{SIZE 8}{SHADOWS ON}{COLOR:YELLOW}Using The Main Menu{COLOR:DEFAULT}{SIZE 6}{SPACINGG 7}
+
+One Must Fall 2097 gives you three distinctively different types of play.
+
+{SIZE 6}{SPACING 9}{COLOR:YELLOW}One Player Game
+{SIZE 6}{SPACING 7}{COLOR:DEFAULT}   This throws you into a series of fights that test your skill in pure fast-action combat. Steel will bend and sparks will fly!
+
+{SIZE 6}{SPACING 9}{COLOR:YELLOW}Two Player Game
+{SIZE 6}{SPACING 7}{COLOR:DEFAULT}   Challenge a human opponent. Two can play with the keyboard, keyboard and joystick, or two joysticks.  
+
+{SIZE 6}{SPACING 9}{COLOR:YELLOW}Tournament play
+{SIZE 6}{SPACING 7}{COLOR:DEFAULT}   Starting with a weakling robot, you fight for cash and use your winnings to upgrade your robot. The ultimate combination of action and strategy!
+{CENTER ON}
+";""
+"{CENTER OFF}
+{SIZE 8}{SHADOWS ON}{COLOR:YELLOW}Other Main Menu Options{SIZE 6}{COLOR:DEFAULT}
+
+
+{SIZE 6}{SPACING 9}{COLOR:YELLOW}Configuration
+{SIZE 6}{SPACING 7}{COLOR:DEFAULT}   Use this main menu choice to change video, sound, keyboard, and joystick settings.
+
+{SIZE 6}{SPACING 9}{COLOR:YELLOW}Gameplay
+{SIZE 6}{SPACING 7}{COLOR:DEFAULT}   Tweak the game speed, computer intelligence, and other play options. You can customize OMF 2097 in many ways.
+{CENTER ON}
+";""
+"{CENTER OFF}
+{SIZE 8}{SHADOWS ON}{COLOR:YELLOW}Choosing A Pilot{COLOR:DEFAULT}
+
+{SIZE 6}{SPACING 7}When you start a new game, you need to choose a pilot to lead your robot in battle. Each pilot has unique stats:
+
+{SIZE 6}{SPACING 9}{COLOR:YELLOW}POWER
+{SIZE 6}{SPACING 7}{COLOR:DEFAULT}   A pilot's pure brute strength.  The higher your power, the more damage you will do when punching and kicking.
+
+{SIZE 6}{SPACING 9}{COLOR:YELLOW}AGILITY
+{SIZE 6}{SPACING 7}{COLOR:DEFAULT}   Quick thinkers make quick competitors.  Agility shows your pilot's reacting speed.
+
+{SIZE 6}{SPACING 9}{COLOR:YELLOW}ENDURANCE
+{SIZE 6}{SPACING 7}{COLOR:DEFAULT}   It's not only tensile strength that keeps a robot on its feet.  Since a pilot feel each blow to his robot, ENDURANCE plays a vital role.
+{CENTER ON}
+";""
+"{CENTER OFF}
+{SIZE 8}{SHADOWS ON}{COLOR:YELLOW}Choosing A Robot{COLOR:DEFAULT}
+
+{SIZE 6}{SPACING 7}{COLOR:DEFAULT}   After selecting a pilot, you face your most important decision - which robot will represent you in combat.  Each robot has many attacks, or moves, with which he can damage and eventually defeat opponents. Each robot also has at least two ""special moves"".
+
+   Special moves are accomplished by quick controller and button combinations.  You must master the special moves if you want to become a champion.
+
+   For more information on control and special moves, see page 10 and read the manual (run HELPME.EXE from the DOS prompt).
+{CENTER ON}
+";""
+"{CENTER OFF}
+{SIZE 8}{SHADOWS ON}{COLOR:YELLOW}Tournament Play{COLOR:DEFAULT}
+
+{SIZE 6}{SPACING 7}{COLOR:DEFAULT}   After choosing tournament play, you're in the tournament command center. The control panel is on the bottom of the screen. Use it to buy or sell parts, take training courses, and fight in a tournament or simulation.
+
+   After creating a new pilot, you see a holographic picture of your robot. Your robot's name and special moves are listed on the top right.
+
+   Your pilot's stats are on the left: POWER, AGILITY, AND ENDURANCE. You can take training courses to improve these.
+
+   Your robot's stats are shown on the bottom right. These change as you buy robotic upgrades.
+{CENTER ON}
+";""
+"{CENTER OFF}
+{SIZE 8}{SHADOWS ON}{COLOR:YELLOW}Robot Stats in Tournament Play{COLOR:DEFAULT}
+
+{SIZE 6}{SPACING 9}{COLOR:YELLOW}ARM SPEED and LEG SPEED
+{SIZE 6}{SPACING 7}{COLOR:DEFAULT}   These gauges show the speed of your robot's limbs.  As these increase,  you'll be able to punch and kick more rapidly.
+
+{SIZE 6}{SPACING 9}{COLOR:YELLOW}ARM POWER and LEG POWER
+{SIZE 6}{SPACING 7}{COLOR:DEFAULT}   These gauges describe the damage you can do when you hit or kick your opponent.
+
+{SIZE 6}{SPACING 9}{COLOR:YELLOW}STUN RESISTANCE
+{SIZE 6}{SPACING 7}{COLOR:DEFAULT}   Upgrade this to help your robot handle the shock of repeated blows. Without, you will often be knocked dizzy.
+
+{SIZE 6}{SPACING 9}{COLOR:YELLOW}ARMOR PLATE:
+{SIZE 6}{SPACING 7}{COLOR:DEFAULT}   Armor plate drastically reduces the damage done to your robot when hit.
+{CENTER ON}
+";""
+"{CENTER OFF}
+{SIZE 8}{SHADOWS ON}{COLOR:YELLOW}The Holding Bay{COLOR:DEFAULT}
+
+{SIZE 6}{SPACING 7}    This is where the robots are prepared and inspected for battle. In a one player game, you'll see a dialog between your pilot and his opponent.
+
+   In a two player game, player one can choose the arena to fight in. Press left and right to switch arenas.
+
+   Next, your pilot is taken into the tournament lab where his nervous system is interfaced with that of his robot. He then slips into a drug-induced sleep. When the pilot awakes, his flesh replaced by hardened steel. With luck and your help, the pilot can defeat his opponent in the arena.
+{CENTER ON}
+";""
+"{CENTER OFF}
+{SHADOWS ON}{SIZE 8}{COLOR:YELLOW}The Arena{COLOR:DEFAULT}
+
+{SIZE 6}{SPACING 7}{COLOR:DEFAULT}Now it's time for the real test!
+
+   The red energy meter at the top shows how much damage your robot can take before shutdown. Every successful strike against you lowers that total. If your energy meter dips below zero, your robot collapses.
+
+   The thin blue bar shows your stun damage. This bar flashes when dangerously low. When it drops below zero, your pilot becomes dizzy and loses control for several seconds.
+
+   Some arenas contain dangerous hazards: fireballs, spikes, fighter jets, and the like. If you can't take the heat, you can turn them off in the GAMEPLAY menu.
+{CENTER ON}
+";""
+"{CENTER OFF}
+{SHADOWS ON}{SIZE 8}{COLOR:YELLOW}Offense{COLOR:DEFAULT}
+
+{SIZE 6}{SPACING 7}{COLOR:DEFAULT}   Robots have a wide range of attacks. Before you can pommel your opponent with them, you must know the controls. You can perform any move with either the keyboard or a joystick.
+
+""Forward"" means towards your opponent.
+""Back"" means away from your opponent.
+
+   The attacks use these directions along with the kick and PUNCH buttons. punching while pressing back will produce a different move than punching while pressing forward.
+
+   Press up to jump. To jump higher and farther,  first press down then press up.
+{CENTER ON}
+";""
+"{CENTER OFF}
+{SHADOWS ON}{SIZE 8}{COLOR:YELLOW}Defense
+
+{SIZE 6}{SPACING 7}{COLOR:DEFAULT}   To defend yourself against an attack while you're on the ground, press back without attacking (don't punch or kick). Your robot will block any type of move, except leg sweeps.
+
+   To block leg sweeps, press down-back. Pressing down-back will not block air attacks.
+
+   While airborne, you cannot defend any attack. Jump with caution.
+{CENTER ON}
+";""
+"{CENTER OFF}
+{SHADOWS ON}{SIZE 8}{COLOR:YELLOW}Playing Tips{COLOR:DEFAULT}
+
+{SIZE 6}{SPACING 7}   Each pilot gives a robot an entirely new feel. Try several pilots and choose one that best suits your abilities. In a one player game, the computer will play the other pilots, using their individual personalities to guide the intelligence of the robots they wield.
+
+   Each robot has several special moves which are both undocumented and very powerful. To perform a special move, you need to combine controller movements and button presses in rapid succession. Watch the computer play to see some of the special moves, then try to do them yourself.
+
+Example: Perform Jaguar's Concussion Cannon by pressing down-back-punch.
+{CENTER ON}
+";""
+"{CENTER OFF}
+{SHADOWS ON}{SIZE 8}{COLOR:YELLOW}Combos
+{SIZE 6}{COLOR:DEFAULT}
+{SIZE 6}{SPACING 7}{COLOR:DEFAULT}
+   A combo is a series of two or more moves that, when performed in sequence, do considerable damage and cannot be blocked after the first hit.
+
+   Whenever you hit with a combo, you are awarded bonus points. If you want to be a truly outstanding player, master as many combos as you can find.
+{CENTER ON}
+";""
+"This should be small and normal size.
+";""
+"This should be small and normal size.
+";""
+"This should be small and normal size.
+";""
+"This should be small and normal size.
+";""
+"This should be small and normal size.
+";""
+"This should be small and normal size.
+";""
+"This should be small and normal size.
+";""
+"Crystal
+";""
+"Steffan
+";""
+"Milano
+";""
+"Christian
+";""
+"Shirro
+";""
+"Jean-Paul
+";""
+"Ibrahim
+";""
+"Angel
+";""
+"Cossette
+";""
+"Raven
+";""
+"Major Kreissack
+";""
+"Jaguar
+";""
+"Shadow
+";""
+"Thorn
+";""
+"Pyros
+";""
+"Electra
+";""
+"Katana
+";""
+"Shredder
+";""
+"Flail
+";""
+"Gargoyle
+";""
+"Chronos
+";""
+"Nova
+";""
+"";""
+"";""
+"";""
+"";""
+"";""
+"";""
+"";""
+"";""
+"";""
+"";""
+"";""
+"";""
+"";""
+"";""
+"Stadium
+";""
+"Danger Room
+";""
+"Power Plant
+";""
+"Fire Pit
+";""
+"The Desert
+";""
+"Fire Pit
+";""
+"Fire Pit
+";""
+"Fire Pit
+";""
+"Fire Pit
+";""
+"Fire Pit
+";""
+"This is where the W.A.R. machines get their first testing. The general public is invited to view the event.
+";""
+"This was W.A.R.'s first danger arena.  Combatants must avoid the dangerous spikes.
+";""
+"Built inside a 21st century lightning receptive power plant, the walls deliver quite a shock.
+";""
+"The ultimate test, computers project holographic spheres that, when hit, ignite fireballs under your enemy's feet.
+";""
+"Stay on your toes and dodge the attacks of the fighter jets to survive in the Desert.
+";""
+"The ultimate test: Computers project holographic spheres that, when hit, ignite fireballs under your enemy's feet.
+";""
+"The ultimate test, computers project holographic spheres that, when hit, ignite fireballs under your enemy's feet.
+";""
+"The ultimate test, computers project holographic spheres that, when hit, ignite fireballs under your enemy's feet.
+";""
+"The ultimate test, computers project holographic spheres that, when hit, ignite fireballs under your enemy's feet.
+";""
+"The ultimate test, computers project holographic spheres that, when hit, ignite fireballs under your enemy's feet.
+";""
+"Do you want to fight this challenger?
+";""
+"And in other news, after ~1's fight tonight, ~2, an unranked competitor, has issued a public challenge to ~1.
+";""
+"Well, if ~8 accepts the challenge, you can bet your life I'll be there to watch the fight!
+";""
+"I sure hope you didn't miss this fight folks, because tonight we have a NEW CHAMPION.
+";""
+"3
+";""
+"his
+";""
+"her
+";""
+"him
+";""
+"her
+";""
+"he
+";""
+"she
+";""
+" ~1 showed incredible abilities with the ~3 as ~2 became little more than a punching bag.
+";""
+"This one, as well as other outstanding hits, have sent ~2 back to the shop for a while.
+";""
+"For all you folks that enjoy an evenly matched battle, I hope you didn't pay for the match at the ~5.
+";""
+"...But for all you who like the occasional one-sided masochistic pouncing, then watch out for ~1.
+";""
+"Whoa, this challenger meant business tonight.  ~1 could show the old pros a thing or two about that ~3.
+";""
+"Check this action out.  This is how ~2 looked the whole match: beaten, bruised, and bewildered.
+";""
+"The crowd cheered as ~2 was defeated in the remarkable showdown with ~1.
+";""
+" ~1 pleased excited onlookers with respectable skill.  Here's the hit that ended the match.
+";""
+" ~1 was looking good this evening.  ~6 ~3 left the ~5 with only a few scars from ~6 overmatched opponent.
+";""
+" ~2 showed some pretty pathetic fighting skills, and ~1 took advantage of him.  Just look at this hit.
+";""
+" The ~5 was rocked tonight by the impressive ~1.  ~2 needs some more practice before ~11 can beat the likes of ~7.
+";""
+" ~4 parts littered the floor after repeated blows like this.  Almost makes me feel sorry for ~2's repair crew.
+";""
+" ~1 fought a respectable battle with ~2 and was victorious.  Not half bad, ~1!
+";""
+"They both did some damage, but ~1 ended the contest with this shot.
+";""
+"...And in the arena tonight, ~2 gave ~1 a run for ~6 money, but came up a few thousand credits short.
+";""
+" ~2 held in there for a while, but ~1 simply out-performed ~10 with moves like this.
+";""
+"All you arena junkies out there got a pretty good show at the ~5.  ~2 fought with skill, but not enough...
+";""
+"...to put down ~1's hulking ~3.  Hey, maybe next time, ~2.
+";""
+" ~1 and ~2 were evenly matched.  The ~4 of ~2 will spend some time in the shop tonight!
+";""
+"These two fought practically blow for blow until ~1 finally nailed ~2 with this well-timed shot.
+";""
+"I sure hope ~1 and ~2's repair crews didn't plan any parties tonight.
+";""
+"With the mediocre performance by ~1, ~6 ~3 repair crew will be stuck in the shop almost as long as ~6 opponent's.
+";""
+"Now this was an even match-up if I've ever seen one.  If they fought this match tomorrow, ~2 could just as easily win.
+";""
+" ~1's final, stumbling blow ended the match in what could only be called a fortunate victory.
+";""
+"Whew, ~2 really tore into ~1.  ~1 should probably take that ~3 back to the training field.
+";""
+"All I can say to ~1 is get some practice. That ~3 won't win without your help.
+";""
+"I'll sum this one up for all you sports fans in two words: TRACK MEET.  ~2 ran circles around, and sometimes over,
+";""
+" ~1 and ~6 ill-fated ~3.  ~1 should start making bets against ~7self if ~8's gonna take dives like this one.
+";""
+"My, my, my...  Who had control of that ~3!  Oh, it was ~1.  Well, I have some advice for you, ~1.
+";""
+"Duck, block, dodge, call in sick, do something other than take hit after hit from that ~4.
+";""
+"This match was pretty one sided.  ~2 dominated the match against the overwhelmed ~1.
+";""
+"The performance by ~2 was simply outstanding. ~1 couldn't react fast enough to stop the onslaught.
+";""
+" ~2 really knows what he's doing out there, or maybe ~1 simply has no clue.  Regardless, this was a blowout.
+";""
+"There were a few lucky shots by ~1, but most of the time the match looked like this.
+";""
+"They must be pretty short on pilots these days to recruit the likes of ~1.
+";""
+"I could have blocked this last hit in my sleep.  Hey, maybe that's the problem.  Somebody wake up ~1.
+";""
+"A good performance by ~1, but obviously not enough to rival ~2's ~4
+";""
+" ~1's prowess is obvious, but this shot really shows what a ~4 can do in the hands of ~2.
+";""
+"Ohh, a bad day in the life of ~1.  Well, I'm sure ~2 won't shed any tears over ~6 loss.
+";""
+" ~1 landed some pretty good shots, but was worn down by ground shaking shots like this one.
+";""
+"Hmm.. ~1 showed some guts in the ~5 against ~2 tonight, but just didn't show enough skill.
+";""
+" ~1 stood ~6 ground courageously, but was eventually left lying on it.  Well ~1, there's always tomorrow.
+";""
+"Nice try ~1.  This was about as close as they come, folks.  ~2 must be thankful for ...
+";""
+"blows like this one.  It was shots like this that kept ~2 just a half-step ahead of ~1.
+";""
+"Wow, this was a close one.  ~1 and ~2 traded blows in the ~5 until...
+";""
+" ~2, fatigued and stumbling, landed this, the final blow.  The next time these two meet, it'll be some rematch.
+";""
+"Folks, you've gotta feel a little sorry for ~1 tonight.  If it weren't for ~2 landing...
+";""
+"a few lucky blows like this one, I think ~1 would have pulled this one off.
+";""
+"Forced to fend for herself after her parents mysterious death, Crystal's determination has earned great respect.
+";""
+"Although he is the youngest competitor in tournament history, Steffan fights with skill beyond his years.
+";""
+"Recruited by Raven for his outstanding kickboxing skills, Milano's speed and dexterity are legendary.
+";""
+"Christian's aggressive style strikes fear in the minds of competitors and desire in the hearts of many young women.
+";""
+"Over his many years of competition, Shirro has developed unrivaled power, yet retains a youthful sense of humor.
+";""
+"His calculating and devious nature along with well-rounded abilities often intimidate Jean-Paul's opponents.
+";""
+"A retired triathlete, Ibrahim's patience and honesty have made him a valued mentor to many aspiring competitors.
+";""
+"Angel's past is shrouded in mystery.  Aside from her reclusive disposition and strong will, little is known of her.
+";""
+"A veteran fighter, Cossette has become cautious, defensive, and bitter after being crippled in the arena.
+";""
+"As major Kreissack's bodyguard and right-hand man, Raven has beaten and humiliated many inside, and outside, the arena.
+";""
+"Boss guy's description.  This really won't be seen, but we'll make space for it anyway.
+";""
+"Sorry, this pilot is available only in the full version of the game.  See ORDERING INFO in the main menu.
+";""
+"Sorry, this robot is available only in the full version of the game.  See ORDERING INFO in the main menu.
+";""
+"Sorry, this tournament is available only in the full version of the game.  See ORDERING INFO in the main menu.
+
+PRESS ANY KEY TO CONTINUE
+";""
+"*Other player stopped responding!
+";""
+"OUT OF SYNC ERROR
+";""
+"Joystick %i seems to be calibrated incorrectly.  Do you wish to recalibrate?
+";""
+"FULL
+VERSION
+ONLY
+";""
+"Unable to initialize joystick %i.  Switching player %i input to keyboard.
+
+PRESS ANY KEY TO CONTINUE
+";""
+"Sorry, the other player is using this.  Please choose another.
+
+PRESS ANY KEY TO CONTINUE
+";""
+"Unable to locate any tournament files.  Somehow, all the files with a TRN extension have been removed from the directory.  You must re-install OMF.
+";""
+"Unable to save file %s.
+
+PRESS ANY KEY TO CONTINUE
+";""
+"NO PILOTS ARE AVAILABLE.  PLEASE CREATE A NEW PILOT.
+
+PRESS ANY KEY TO CONTINUE
+";""
+"THE ONE AND ONLY PILOT ON FILE IS ALREADY LOADED.
+
+PRESS ANY KEY TO CONTINUE
+";""
+"NO PILOTS AVAILABLE FOR DELETION.
+
+PRESS ANY KEY TO CONTINUE
+";""
+"Unable to locate joystick.  Make sure the joystick is plugged into your joystick port before running OMF.
+
+PRESS ANY KEY TO CONTINUE
+";""
+"This machine does not have enough conventional memory to run sound and music.  %lik is required to run sounds, and %lik is required for both sound and music.
+
+PRESS ANY KEY TO CONTINUE
+";""
+"This machine does not have enough conventional memory (%lik required) to run music.  Music disabled.
+
+PRESS ANY KEY TO CONTINUE
+";""
+"This machine does not have enough conventional memory (%lik required) to run sound.  Sound disabled.
+
+PRESS ANY KEY TO CONTINUE
+";""
+"This machine does not have enough conventional memory.  %lik is required.
+
+PRESS ANY KEY TO CONTINUE
+";""
+"Sorry, this machine has less than the minimum XMS requirements.
+%lik, %li more bytes are needed to run One Must Fall 2097.
+
+";""
+"Ran out of memory.
+Try to free up more upper memory.
+";""
+"Error opening file: %s
+";""
+"Ran out of XMS.
+";""
+"Music load error #%i, loading music file %s.
+";""
+"mSampleLoad error #%i.
+";""
+"TRIED TO LOAD OBJECT LARGER THAN WORKSPACE.
+NEED TO ENLARGE WORKSPACE SIZE.
+";""
+"Your opponent changing system settings.
+
+Please wait.
+";""
+"The file %s has been altered or damaged and is no longer compatible with your opponents machine.  You must repair this file or reinstall the game.
+";""
+"The file %s on your opponents machine has been altered or damaged and is no longer compatible with your machine.
+";""
+"Your opponent is busy doing something.
+
+Please wait.
+";""
+"RECORD FILE ERROR
+";""
+"Your opponent has left the game.
+";""
+"PLAYER
+";""
+"THE OTHER GUY
+";""
+"That whimp isn't here yet!  I really hate waiting.
+";""
+"Your opponent has not yet arrived
+";""
+"Your opponent is playing in the tournament.  You must choose TOURNAMENT PLAY and challenge him with a saved pilot.
+";""
+"Your opponent is playing a two player game.  You must choose TWO PLAYER GAME to challenge him.
+";""
+"Gameplay options have been copied from your opponent.
+
+PRESS <ALT> G FOR THE GAMEPLAY MENU
+";""
+"Gameplay options have been sent to your opponent.
+
+PRESS <ALT> G FOR THE GAMEPLAY MENU
+";""
+"CHOOSE YOUR ROBOT
+";""
+"CHOOSE YOUR PILOT
+";""
+"OMF_END.BIN
+";""
+"FIRE
+";""
+"ICE
+";""
+"$ %sk
+";""
+"ENTER PILOT'S NAME
+";""
+"WITH
+";""
+"SCOREBOARD -
+";""
+" %d of %d
+";""
+"PLAYER NAME       ROBOT    PILOT          SCORE
+";""
+"ENTERING THE ARENA
+";""
+"Press PGDN or PGUP to change page
+Press ESC to exit help
+";""
+"PAGE
+";""
+"VS.
+";""
+" CONSECUTIVE HITS
+";""
+" HIT COMBO
+";""
+"PERFECT ROUND
+";""
+"VITALITY
+";""
+"SCRAP BONUS
+";""
+"DESTRUCTION BONUS
+";""
+"Type OMF to start game.
+
+";""
+"Please run SETUP.EXE before running OMF.EXE
+
+";""
+"Have a nice day.
+
+";""
+"Error occurred on line %d of module %s
+
+";""
+"GAME PAUSED
+
+PRESS ANY KEY TO CONTINUE
+";""
+"Are you sure you want to quit this game?
+";""
+"Do you wish to continue?
+";""
+"CALIBRATE JOYSTICK
+";""
+"Calibrate joystick by moving in a complete circle.  Letting joystick 'rest' in center should cause center button to be pressed.  Press ESC to abort or joystick button to accept.
+";""
+"POWER
+";""
+"AGILITY
+";""
+"ENDURANCE
+";""
+"NORMAL
+";""
+"HYPER
+";""
+"ANOTHER PILOT BY THE NAME OF %s HAS THE SAME FILENAME.  DO YOU WISH TO OVERWRITE THIS PILOT?
+";""
+"ARE YOU SURE YOU WANT TO DELETE PILOT %s?
+";""
+"SELECT
+";""
+"SELECT PHOTO FOR PILOT %s
+";""
+"SELECT PILOT TO LOAD
+";""
+"SELECT PILOT TO DELETE
+";""
+"SELECT OPPONENT
+";""
+"NO
+";""
+"YES
+";""
+"OFF
+";""
+"ON
+";""
+"FASTEST
+";""
+"SLOWEST
+";""
+"ONE ROUNDa
+";""
+"NORMAL
+";""
+"LOW
+";""
+"NORMAL
+";""
+"FAST
+";""
+"Sorry, HYPER mode is available only in the full version of the game.  See ORDERING INFO in the main menu. 
+
+Press any key to continue.
+";""
+"CHOOSE SOUND CARD
+";""
+"Choose sound card.  If you do not have a sound card, choose PC SPEAKER.  PC Speaker sound can be disabled from within the game if you prefer silence.
+";""
+"PC Speaker
+";""
+"Unable to initialize sound card.  Check your sound card settings and make sure IRQ, DMA, and base IO Address comply.
+
+PRESS ANY KEY TO CONTINUE
+";""
+"NONE
+";""
+"LOW
+";""
+"MEDIUM
+";""
+"HIGH
+";""
+"ONE PLAYER GAMEa
+";"UN JUGADORa
+"
+"TWO PLAYER GAMEa
+";"DOS JUGADORESa
+"
+"TOURNAMENT PLAYa
+";"TORNEOSa
+"
+"CONFIGURATIONa
+";"CONFIGURACIÓNa
+"
+"GAMEPLAYa
+";"OPCIONES DE JUEGOa
+"
+"ORDERING INFOa
+";"INFORMACIÓNa
+"
+"HELPa
+";"AYUDAa
+"
+"DEMOa
+";"DEMOa
+"
+"SCOREBOARDa
+";"CLASIFICACIÓNa
+"
+"QUITa
+";"SALIRa
+"
+"ADVANCED OPTIONS
+";""
+"REHIT MODE %sa
+";""
+"DEF. THROWS %sa
+";""
+"THROW RANGE %i%%a
+";""
+"JUMP HEIGHT %i%%a
+";""
+"HIT PAUSE %ia
+";""
+"VITALITY x %i%%a
+";""
+"KNOCK DOWN %sa
+";""
+"BLOCK DAMAGE %i%%a
+";""
+"ENHANCE %s
+";""
+"DONEa
+";""
+"NONE
+";""
+"LEVEL 1
+";""
+"LEVEL 2
+";""
+"NONE
+";""
+"KICKS
+";""
+"PUNCHES
+";""
+"BOTH
+";""
+"This will allow multiple hits to an airborne enemy.  However, after a move has connected it can no longer rehit.  If you mix up your moves, you can get some wild ""juggling"" combos.  ""Extra"" hits will inflict only 60% damage.
+";""
+"Allow player to throw enemy from a defensive (back) position.
+";""
+"Change the distance from which a player can throw his enemy (Defaults to 100%).
+";""
+"Change the height of the players jumps (Defaults to 100%).  This has no effect in tournament mode.
+";""
+"This effects the amount of time the game pauses during a hit or a block (Defaults to 4).
+";""
+"This will effect the amount of hits a player can take.  Increasing this will allow for longer matches (Defaults to 100%).  This has no effect in tournament mode.
+";""
+"This will make the indicated jumping move knock down the opponent when it hits.
+";""
+"This will cause damage to be inflicted when any move is blocked.
+";""
+"This will automaticaly enhance both robots in a network game to the level specified.
+";""
+"Exit ADVANCED OPTIONS.
+";""
+"GAMEPLAY
+";""
+"SPEED %sa
+";""
+"FIGHT MODE %sa
+";""
+"POWER 1 %sa
+";""
+"POWER 2 %sa
+";""
+"HAZARDS %sa
+";""
+"%sa
+";""
+"BEST %i OF %ia
+";""
+"ADVANCED OPTIONSa
+";""
+"CONFIGURATIONa
+";""
+"DONEa
+";""
+"Change the overall speed of the game.  Press left and right to change.
+";""
+"Fight mode can be either NORMAL or HYPER.  Hyper mode will enhance your special moves.  Check the robot description section of help for more information.
+";""
+"Change the power of player 1's hits and throws.  This setting will take effect only in two player games.  Press left and right to change.
+";""
+"Change the power of player 2's hits and throws.  This setting will take effect only in two player games.  Press left and right to change.
+";""
+"Some arenas have dangerous environments:  spikes, electricity, fighter planes, and the like.  This option turns them on and off.
+";""
+"This determines how well the computer fights in a one player game.  This has no effect on two player games.  Press left and right to change.
+";""
+"This will set up matches so that they are one round, best two out of three rounds, or best three out of five rounds.
+";""
+"Do I really have to tell you what this is?
+";""
+"Set various game options.
+";""
+"Go back to the main menu.
+";""
+"OMF 2097
+";""
+"RETURN TO GAMEa
+";""
+"SOUND %sa
+";""
+"MUSIC %sa
+";""
+"SPEED %sa
+";""
+"VIDEO OPTIONSa
+";""
+"HELPa
+";""
+"QUITa
+";""
+"FORFEITa
+";""
+"Continue fighting.
+";""
+"Raise or lower the volume of all sound effects.  Press left or right to change.
+";""
+"Raise or lower the volume of music.  Press left or right to change.
+";""
+"Change the speed of the game when in the arena.  Press left or right to change.
+";""
+"These are miscellaneous options for visual effects and detail levels.
+";""
+"Obtain detailed and thorough explanation of the various options for which you may need a detailed and thorough explanation.
+";""
+"Quit game and return to main menu.
+";""
+"You will lose the match and still pay for repairs on your robot.
+";""
+"\x7F|||||||
+";""
+"\x7F\x7F||||||
+";""
+"\x7F\x7F\x7F|||||
+";""
+"\x7F\x7F\x7F\x7F||||
+";""
+"\x7F\x7F\x7F\x7F\x7F|||
+";""
+"\x7F\x7F\x7F\x7F\x7F\x7F||
+";""
+"\x7F\x7F\x7F\x7F\x7F\x7F\x7F|
+";""
+"\x7F\x7F\x7F\x7F\x7F\x7F\x7F\x7F
+";""
+"||||||||||
+";""
+"\x7F|||||||||
+";""
+"\x7F\x7F||||||||
+";""
+"\x7F\x7F\x7F|||||||
+";""
+"\x7F\x7F\x7F\x7F||||||
+";""
+"\x7F\x7F\x7F\x7F\x7F|||||
+";""
+"\x7F\x7F\x7F\x7F\x7F\x7F||||
+";""
+"\x7F\x7F\x7F\x7F\x7F\x7F\x7F|||
+";""
+"\x7F\x7F\x7F\x7F\x7F\x7F\x7F\x7F||
+";""
+"\x7F\x7F\x7F\x7F\x7F\x7F\x7F\x7F\x7F|
+";""
+"\x7F\x7F\x7F\x7F\x7F\x7F\x7F\x7F\x7F\x7F
+";""
+"CPU: PUNCHING BAG
+";""
+"CPU: ROOKIE
+";""
+"CPU: VETERAN
+";""
+"CPU: WORLD CLASS
+";""
+"CPU: CHAMPION
+";""
+"CPU: DEADLY
+";""
+"CPU: ULTIMATE
+";""
+"CUSTOM KEYBOARD SETUP
+";""
+"JUMP UP
+";""
+"JUMP RIGHT
+";""
+"WALK RIGHT
+";""
+"DUCK FORWARD
+";""
+"DUCK
+";""
+"DUCK BACK
+";""
+"WALK BACK
+";""
+"JUMP LEFT
+";""
+"PUNCH
+";""
+"KICK
+";""
+"DONEa
+";""
+"Press enter to change key, then press key desired for the specified action.  Press ESC when done.
+";""
+"Press enter to change key, then press key desired for the specified action.  Press ESC when done.
+";""
+"Press enter to change key, then press key desired for the specified action.  Press ESC when done.
+";""
+"Press enter to change key, then press key desired for the specified action.  Press ESC when done.
+";""
+"Press enter to change key, then press key desired for the specified action.  Press ESC when done.
+";""
+"Press enter to change key, then press key desired for the specified action.  Press ESC when done.
+";""
+"Press enter to change key, then press key desired for the specified action.  Press ESC when done.
+";""
+"Press enter to change key, then press key desired for the specified action.  Press ESC when done.
+";""
+"Press enter to change key, then press key desired for the specified action.  Press ESC when done.
+";""
+"Press enter to change key, then press key desired for the specified action.  Press ESC when done.
+";""
+"Leave custom keyboard setup.
+";""
+"VIDEO OPTIONS
+";""
+"SHADOWS %sa
+";""
+"ANIMATION %sa
+";""
+"PALETTE ANIM %sa
+";""
+"SNOW CHECKING %sa
+";""
+"SCREEN SHAKES %sa
+";""
+"MENUS %s
+";""
+"RESET TO DEFAULTa
+";""
+"DONEa
+";""
+"Turn robot shadows on and off.  Turn this off to improve the game's speed while in the arena.
+";""
+"Turn extra animation on and off.  If you turn this off, the game will run faster but won't look as detailled.
+";""
+"This will turn off all palette animation:  lightening flashes, flame flicker, and the like.  Turn this off for faster play, or if your screen flickers.
+";""
+"Turning this off will speed up palette animations, but may cause snow or flicker with some video cards.
+";""
+"Turn this off to eliminate the screen 'shaking' when a character hits the wall, a character is thrown, etc.
+";""
+"Normal menus look nice but may be a little slow on some machines.  Changes will take place after leaving the menus.
+";""
+"This will restore all video options to the default settings.
+";""
+"Exit from this menu.
+";""
+"LOW
+";""
+"MEDIUM
+";""
+"HIGH
+";""
+"SOUND CARD SETUP
+";""
+"QUALITY %sa
+";""
+"NONEa
+";""
+"IO PORT %xha
+";""
+"8-BIT DMA %ia
+";""
+"16-BIT DMA %ia
+";""
+"IRQ %ia
+";""
+"MIDI IO PORT %xha
+";""
+"MIDI IRQ %ia
+";""
+"DONEa
+";""
+"Setting the sound quality low may help overall speed on slower machines.  This does not affect PC Speaker and some sound cards, like the Gravis Ultra Sound.
+";""
+"Choose a sound card to play sound effects and music.
+";""
+"Choose the IO address of the card.  Press LEFT or RIGHT to change value.
+";""
+"Choose the 8-bit DMA channel of the card.  Press LEFT or RIGHT to change value.
+";""
+"Choose the 16-bit DMA channel of the card.  Press LEFT or RIGHT to change value.
+";""
+"Choose the IRQ number of the card.  Press LEFT or RIGHT to change value.
+";""
+"Choose the MIDI IO address of the card.  Press LEFT or RIGHT to change value.
+";""
+"Choose the MIDI IRQ of the card.  Press LEFT or RIGHT to change value.
+";""
+"Exit SETUP.
+";""
+"CONFIGURATION
+";""
+"PLAYER 1 INPUTa
+";""
+"PLAYER 2 INPUTa
+";""
+"VIDEO OPTIONSa
+";""
+"SOUND %sa
+";""
+"MUSIC %sa
+";""
+"SOUND TEST %ia
+";""
+"STEREO %sa
+";""
+"DONEa
+";""
+"NORMAL
+";""
+"REVERSED
+";""
+"Choose the control for player 1: keyboard or joystick.
+";""
+"Choose the control for player 2: keyboard or joystick.
+";""
+"Various options for visual effects and detail levels.
+";""
+"Raise or lower the volume of all sound effects.  Press left or right to change.
+";""
+"Raise or lower the volume of music.  Press left or right to change.
+";""
+"SOUND EFFECTS TEST.  Press left and right to change sound effect, and enter to play it.
+";""
+"Switch stereo sound between left and right speakers.
+";""
+"Leave CONFIGURATION.
+";""
+"CHOOSE INPUT DEVICE FOR PLAYER %i
+";""
+"RIGHT KEYBOARDa
+";""
+"LEFT KEYBOARDa
+";""
+"CUSTOM KEYBOARDa
+";""
+"JOYSTICK 1a
+";""
+"JOYSTICK 2a
+";""
+"DONEa
+";""
+"This will use the numeric keypad for movement, enter for punch, and right shift for kick.
+";""
+"This will set 'Q', 'W', and 'E' for jumping directions, 'A' and 'D' for left and right and 'Z', 'X', and 'C' for ducking.  TAB and CTRL control punching and kicking.
+";""
+"Invent your own keyboard settings.
+";""
+"Use joystick 1.
+";""
+"Use joystick 2.  This is only available if you have a special cable to connect two joysticks to your computer.
+";""
+"Leave without changing anything.
+";""
+"ALUMINUM
+(EASY)
+";""
+"IRON
+(MEDIUM)
+";""
+"STEEL
+(HARD)
+";""
+"HEAVY
+METAL
+";""
+"POWER
+";""
+"AGILITY
+";""
+"ENDUR.
+";""
+"ARENA
+";""
+"SIM
+";""
+"NEW TOURNAMENT
+";""
+"LOAD
+";""
+"DELETE
+";""
+"NEW
+";""
+"BUY
+";""
+"SELL
+";""
+"TRAINING
+COURSES
+";""
+"TRADE
+ROBOT
+";""
+"AVAILABLE:
+";""
+"ARMOR
+";""
+"ARMOR PLATE:
+";""
+"STUN RES.
+";""
+"STUN RES.:
+";""
+"%s
+SPEED
+";""
+"%s SPEED:
+";""
+"%s
+POWER
+";""
+"%s POWER:
+";""
+"%s
+SPEED
+";""
+"%s SPEED:
+";""
+"%s
+POWER
+";""
+"%s POWER:
+";""
+" D
+ O
+ N
+ E
+";""
+" Q
+ U
+ I
+ T
+";""
+"NONE
+";""
+"UNAVAILABLE
+";""
+"NOT
+AVAILABLE
+";""
+"MINIMUM LEVEL
+";""
+"While working for the money to enter the tournament, your hard earned skills have dwindled and parts of your robot have deteriorated.  You vow never again to be so careless with your money.
+
+PRESS ANY KEY TO CONTINUE
+";""
+"While working for the money to enter the tournament, your hard earned skills have dwindled and parts of your robot have deteriorated.  You vow never again to be so careless with your money.
+
+PRESS ANY KEY TO CONTINUE
+";""
+"While working for the money to enter the tournament, your hard earned skills have dwindled and parts of your robot have deteriorated.  You vow never again to be so careless with your money.
+
+PRESS ANY KEY TO CONTINUE
+";""
+"YOU WILL HAVE TO SPEND TIME WORKING AS A MECHANIC TO EARN ENOUGH MONEY FOR THIS TOURNAMENT.  ARE YOU SURE YOU WANT TO ENTER %s?
+";""
+"ARE YOU SURE YOU WANT TO FORFEIT %s TO ENTER %s?
+";""
+"YOU ARE ALREADY COMPETING IN %s.  DO YOU WISH TO FORFEIT AND RE-ENTER %s?
+";""
+"SELECT THE TOURNAMENT YOU WISH TO ENTER
+";""
+"SELECT A DIFFICULTY LEVEL
+";""
+"NO AFFORDABLE
+ROBOTS AVAILABLE
+FOR TRADE
+";""
+"SALES PRICE:
+";""
+"UPGRADE COST:
+";""
+"Level %d
+";""
+"SPECIAL MOVES:
+
+Jaguar Leap
+
+Concussion Cannon
+
+Overhead Throw
+";""
+"SPECIAL MOVES:
+
+Shadow Dive
+
+Shadow Punch
+
+Shadow Slide
+
+Shadow Grab
+";""
+"SPECIAL MOVES:
+
+Speed-Kick
+
+Off-Wall Attack
+
+Spike-Charge
+";""
+"SPECIAL MOVES:
+
+Fire Spin
+
+Super Thrust Attack
+
+Jet Swoop
+";""
+"SPECIAL MOVES:
+
+Ball Lightning
+
+Rolling Thunder
+
+Electric Shards
+";""
+"SPECIAL MOVES:
+
+Rising Blade
+
+Head Stomp
+
+Razor Spin
+";""
+"SPECIAL MOVES:
+
+Head-Butt
+
+Flip Kick
+
+Flying Hands
+";""
+"SPECIAL MOVES:
+
+Spinning Throw
+
+Charging Punch
+
+Swinging Chains
+";""
+"SPECIAL MOVES:
+
+Diving Claw
+
+Flying Talon
+
+Wing Charge
+";""
+"SPECIAL MOVES:
+
+Small-Scale Teleportation
+
+Matter Phasing
+
+Stasis Activator
+";""
+"SPECIAL MOVES:
+
+Mini grenade
+
+Missile Launcher
+
+Earthquake smash
+";""
+"SPECIAL MOVES:
+
+TELEPORT
+JUMP THROUGH WALL THINGIE
+STASIS CRYSTAL
+";""
+"SPECIAL MOVES:
+
+FLASH KICK RIP-OFF
+SPIKE CHARGE
+WALL SPIKE
+";""
+"SPECIAL MOVES:
+
+JET CHARGE
+FLAME DIVE
+";""
+"SPECIAL MOVES:
+
+JET CHARGE
+FLAME DIVE
+";""
+"SPECIAL MOVES:
+
+JET CHARGE
+FLAME DIVE
+";""
+"SPECIAL MOVES:
+
+JET CHARGE
+FLAME DIVE
+";""
+"SPECIAL MOVES:
+
+JET CHARGE
+FLAME DIVE
+";""
+"SPECIAL MOVES:
+
+JET CHARGE
+FLAME DIVE
+";""
+"SPECIAL MOVES:
+
+JET CHARGE
+FLAME DIVE
+";""
+"BLUNT STONE'S
+POWER ENHANCEMENT
+TECHNIQUES:
+";""
+"THE LEGENDARY
+FLASH'S TRAINING
+FOR THE DEXTERITY
+CHALLENGED:
+";""
+"VLAD IRONSIDE'S
+AEROBIC AND SHOCK
+RESILIENCE
+WORKSHOP:
+";""
+"TAKE POWER TRAINING COURSE FOR %s?
+";""
+"TAKE AGILITY TRAINING COURSE FOR %s?
+";""
+"TAKE ENDURANCE TRAINING COURSE FOR %s?
+";""
+"TRADE YOUR %s FOR A %s AND %s?
+";""
+"TRADE YOUR %s AND %s FOR A %s?
+";""
+"TRADE YOUR %s FOR A %s?
+";""
+"SELL LEVEL %d %s SPEED UPGRADE FOR %s?
+";""
+"PURCHASE LEVEL %d %s SPEED UPGRADE FOR %s?
+";""
+"SELL LEVEL %d %s POWER UPGRADE FOR %s?
+";""
+"PURCHASE LEVEL %d %s POWER UPGRADE FOR %s?
+";""
+"SELL LEVEL %d STUN RESISTANCE FOR %s?
+";""
+"PURCHASE LEVEL %d STUN RESISTANCE FOR %s?
+";""
+"SELL LEVEL %d ARMOR PLATING FOR %s?
+";""
+"PURCHASE LEVEL %d ARMOR PLATING FOR %s?
+";""
+"The perfect difficulty setting for new players.
+";""
+"Think you're ready to fight with the big boys?
+";""
+"To survive, you'll need ball bearings of steel.
+";""
+"Prepare to be rocked!
+";""
+"TRAIN TO INCREASE PILOT'S POWER LEVEL
+";""
+"TRAIN TO INCREASE PILOT'S AGILITY LEVEL
+";""
+"TRAIN TO INCREASE PILOT'S ENDURANCE LEVEL
+";""
+"LEAVE THE PILOT TRAINING CENTER
+";""
+"ENTER ARENA AND FIGHT %s
+";""
+"TAKE TRAINING COURSE TO INCREASE POWER, AGILITY, OR ENDURANCE
+";""
+"PURCHASE UPGRADE KITS FOR YOUR ROBOT
+";""
+"SELL UPGRADE KITS FROM YOUR ROBOT
+";""
+"LOAD PILOT FROM DISK
+";""
+"CREATE A NEW PILOT
+";""
+"DELETE A PILOT FROM DISK
+";""
+"PRACTICE AGAINST ANY ENEMY PILOT OR PLAYER IN A COMPUTER SIMULATION
+";""
+"LEAVE THE COMMAND CENTER
+(YOUR PILOT WILL BE SAVED AUTOMATICALLY)
+";""
+"REGISTER FOR A NEW TOURNAMENT
+";""
+"CHANGE MAIN BODY COLOR FOR ROBOT
+";""
+"CHANGE MAIN BODY COLOR FOR ROBOT
+";""
+"CHANGE SECONDARY BODY COLOR FOR ROBOT
+";""
+"CHANGE SECONDARY BODY COLOR FOR ROBOT
+";""
+"CHANGE THIRD BODY COLOR FOR ROBOT
+";""
+"CHANGE THIRD BODY COLOR FOR ROBOT
+";""
+"SELL POWER LEVEL FOR %s ATTACKS
+";""
+"UPGRADE THE DAMAGE DONE BY ALL %s ATTACKS
+";""
+"SELL POWER LEVEL FOR %s ATTACKS
+";""
+"UPGRADE THE DAMAGE DONE BY ALL %s ATTACKS
+";""
+"SELL SPEED LEVEL FOR %s ATTACKS
+";""
+"UPGRADE THE SPEED OF ALL %s ATTACKS
+";""
+"SELL SPEED LEVEL FOR %s ATTACKS
+";""
+"UPGRADE THE SPEED OF ALL %s ATTACKS
+";""
+"SELL ARMOR PLATING LEVEL FROM ROBOT
+";""
+"UPGRADE ARMOR PLATING OF THE ROBOT
+";""
+"SELL STUN RESISTANCE LEVEL FROM ROBOT
+";""
+"UPGRADE STUN RESISTANCE LEVEL FOR ROBOT
+";""
+"TRADE CURRENT ROBOT FOR ANOTHER TYPE OF ROBOT
+";""
+"TRADE CURRENT ROBOT FOR ANOTHER TYPE OF ROBOT
+";""
+"LEAVE THE EQUIPMENT EXCHANGE CENTER
+";""
+"LEAVE ROBOT ENHANCEMENT CENTER
+";""
+"RANK
+%i
+";""
+"NO
+RANK
+";""
+"NO RANK
+";""
+" NAME:
+";""
+" RANK:
+";""
+" WINS:
+";""
+"LOSES:
+";""
+"MONEY:
+";""
+"MODEL:
+";""
+"POWER
+";""
+"AGILITY
+";""
+"ENDURANCE
+";""
+"%s SPEED
+";""
+"%s POWER
+";""
+"%s SPEED
+";""
+"%s POWER
+";""
+"ARMOR
+";""
+"STUN RES
+";""
+"The clean-up crews found some kind of enhancement hardware in the wreckage you left out there.  The techs are installing it in your robot.
+";""
+"Pathetic, kid, really pathetic.  Couldn't stand the heat so you bailed out.  You've gotta learn how to face your fights, or you'll always be the whining coward you were today.
+";""
+"Whew, you got beat pretty bad.  You gotta put extra time in on the sims before your next one.
+";""
+"Tryin to keep my boys busy, eh?
+";""
+"Hey, hey, you better get back out there.  There's a few places on that 'bot that weren't ripped to shreds.
+";""
+"Oh, man.  You ever hear of blocking?
+";""
+"You're lucky I like my work more than my wife.
+";""
+"Well, at least you won.  Too bad I'll be here all night.
+";""
+"Looks like you barely pulled that one off, kid.
+";""
+"You've got to learn some defense, or you'll always get beat up like this.
+";""
+"Not too bad, looks like you kept at least one step ahead of 'em.
+";""
+"Nice job.  Next time you could keep away from him a little more.  Make my job easier, eh kid?
+";""
+"Come on kid, keep your guard up in there.  You didn't do bad, but you could've done a lot better.
+";""
+"Whoa, you've been studying some of my old fights in the holo-library, haven't cha.  You may have some talent, kid.
+";""
+"Humph.  You think you're pretty good, don't you.  Well, if I was younger, I'd show you a thing or two.
+";""
+"Well, looks like I get to go home early tonight.
+";""
+"LISTEN, and listen close.  I told the tech's you'd pay them back on the next match, so if you don't win, it's back to the bleachers for you.  got it?
+";""
+"Well, I warned you.  The tournament officials are kicking you out for not paying your bills.  Maybe you ought'a find another career, kid.
+";""
+"YOU GOTTA START TURNING A PROFIT.  I HAD TO SELL A %s JUST TO COVER THE REPAIR bill.
+";""
+"Financial Report
+";""
+"        PROFIT:
+";""
+"   REPAIR COST:
+";""
+"      WINNINGS:
+";""
+"       BONUSES:
+";""
+"FIGHT
+STATISTICS
+";""
+"   HITS LANDED:
+";""
+"AVERAGE DAMAGE:
+";""
+"FAILED ATTACKS:
+";""
+"HIT/MISS RATIO:
+";""
+"    HITS TAKEN:
+";""
+"OPPONENT
+";""
+"   HITS LANDED:
+";""
+"AVERAGE DAMAGE:
+";""
+"FAILED ATTACKS:
+";""
+"HIT/MISS RATIO:
+";""
+"ARM
+";""
+"LEG
+";""
+"FLAIL
+";""
+"FLAME
+";""
+"BLADE
+";""
+"BLADE
+";""
+"BLADE
+";""
+"BLADE
+";""
+"BLADE
+";""
+"BLADE
+";""
+"BLADE
+";""
+"BLADE
+";""
+"BLADE
+";""
+"BLADE
+";""
+"BLADE
+";""
+"
+";""
+"ESCAPE
+";""
+"1
+";""
+"2
+";""
+"3
+";""
+"4
+";""
+"5
+";""
+"6
+";""
+"7
+";""
+"8
+";""
+"9
+";""
+"0
+";""
+"-
+";""
+"=
+";""
+"BACK SPACE
+";""
+"TAB
+";""
+"Q
+";""
+"W
+";""
+"E
+";""
+"R
+";""
+"T
+";""
+"Y
+";""
+"U
+";""
+"I
+";""
+"O
+";""
+"P
+";""
+"[
+";""
+"]
+";""
+"RETURN
+";""
+"CTRL
+";""
+"A
+";""
+"S
+";""
+"D
+";""
+"F
+";""
+"G
+";""
+"H
+";""
+"J
+";""
+"K
+";""
+"L
+";""
+"";""
+"'
+";""
+"`
+";""
+"LEFT SHIFT
+";""
+"\\
+";""
+"Z
+";""
+"X
+";""
+"C
+";""
+"V
+";""
+"B
+";""
+"N
+";""
+"M
+";""
+",
+";""
+".
+";""
+"/
+";""
+"RIGHT SHIFT
+";""
+"*
+";""
+"ALT
+";""
+"SPACE BAR
+";""
+"
+";""
+"F1
+";""
+"F2
+";""
+"F3
+";""
+"F4
+";""
+"F5
+";""
+"F6
+";""
+"F7
+";""
+"F8
+";""
+"F9
+";""
+"F10
+";""
+"
+";""
+"
+";""
+"UP LEFT ARROW
+";""
+"UP ARROW
+";""
+"UP RIGHT ARROW
+";""
+"-
+";""
+"LEFT ARROW
+";""
+"5
+";""
+"RIGHT ARROW
+";""
+"+
+";""
+"DOWN LEFT ARROW
+";""
+"DOWN ARROW
+";""
+"DOWN RIGHT ARROW
+";""
+"INSERT
+";""
+"DELETE
+";""
+"SYS REQ
+";""
+"
+";""
+"
+";""
+"
+";""
+"
+";""
+"
+";""
+"
+";""
+"
+";""
+"
+";""
+"
+";""
+"
+";""
+"
+";""
+"
+";""
+"
+";""
+"
+";""
+"
+";""
+"
+";""
+"
+";""
+"
+";""
+"
+";""
+"
+";""
+"
+";""
+"
+";""
+"
+";""
+"
+";""
+"
+";""
+"I am not impressed with your pathetic fighting skills.  Come back when you've learned to fight.
+";""
+"Choose a higher CPU difficulty level from the GAMEPLAY menu.  %s level required to challenge %s.
+
+PRESS ANY KEY TO CONTINUE
+";""
+"You look familiar
+";""
+"Don't underestimate me!
+";""
+"You knew my father.  What happened to him?
+";""
+"I am skilled enough to face any danger, brother.
+";""
+"Don't stand in my way!  I must be victorious!
+";""
+"I can make you talk!
+";""
+"I fight for revenge!  You cannot stop me.
+";""
+"Beauty is only one of my many assets.
+";""
+"Is there anything you can tell me?
+";""
+"Surely you know something?
+";""
+"I know you must have killed my parents.  I will have revenge!
+";""
+"I'll wipe that smile off your face, softness.
+";""
+"You look maavelous!
+";""
+"You're about to see perfection in action, Pony-tail.
+";""
+"Eat lead, Blondie!
+";""
+"Hey pops, ain't it time for your nap?
+";""
+"Watch and learn, quiet boy.  I give you 30 ticks before you fall.
+";""
+"You can leave now and avoid the embarrassment.
+";""
+"After I take you down, I'll take you out!
+";""
+"Surely you don't think you can win?
+";""
+"I'll let you wash my 'bot when we're done.
+";""
+"At last a worthy adversary.  Get ready to rock!
+";""
+"You look prepared.  It will be a great battle.
+";""
+"Arrogance makes cowards of men, my friend.
+";""
+"When I think about you...
+";""
+"I can only wish you well on your endeavors.
+";""
+"The company will soon thrive under my rule.
+";""
+"Hello, friend.
+";""
+"I care little for your motives.  You will soon see my way.
+";""
+"I am quite sure we shall meet again.
+";""
+"I can only say that I respect your tenacity.
+";""
+"I know of your plans.  You should be more discrete.
+";""
+"You have no idea of the impact this fight may have.
+";""
+"After I win, you will stop this nonsense.
+";""
+"You had best tell me all you know of my parents.
+";""
+"You won't stand between me and my real enemy.
+";""
+"Do you think I look good in this color?
+";""
+"My parents knew you well.   What do you know?
+";""
+"What kind of V.P. could you be?
+";""
+"Tell me about your experiments.
+";""
+"If I win, promise you'll give me some clue!
+";""
+"I can only hope that the future ruler will be just.
+";""
+"As an employee of W.A.R., you must have information!
+";""
+"You killed my father, prepare to die.
+";""
+"A girl of your beauty shouldn't be so troubled.
+";""
+"And now the little boy will go to school...
+";""
+"Do you think your choice in 'bots was right?
+";""
+"Your father was a good man.  Things will work themselves out soon.
+";""
+"Do you use turtle wax on that head?
+";""
+"Hope you don't mind a few dents in that 'bot.
+";""
+"Well, Ib!  Long time no see...
+";""
+"Just what are you, girl?
+";""
+"Though I admire you, I must have this victory!
+";""
+"I know many of your weaknesses.  You can forfeit now, boy.
+";""
+"What are you doing here?  Oh well, the more the merrier.
+";""
+"Consider yourself warned.
+";""
+"I have no respect for you.
+";""
+"I was born to rule this company.
+";""
+"You have no possibility of winning.
+";""
+"How can you laugh while W.A.R. continues its experiments?
+";""
+"I bet I know what you're thinking.
+";""
+"Kreissack won't let you live.  Quit now.
+";""
+"Of you I know nothing.
+";""
+"Good luck.
+";""
+"Your plans cannot succeed.  Your enemies are too powerful.
+";""
+"Your days of power will soon come to an end!
+";""
+"The experiment your father worked on should have never started.
+";""
+"You are in for a humiliating loss.
+";""
+"Between my skill and choice of robot, I cannot lose!
+";""
+"Your mother was an innocent victim.
+";""
+"You can no longer be a neutral party to what is happening here.
+";""
+"Intelligence is a gift, but wisdom is earned.
+";""
+"Two guys walk into a bar...
+";""
+"Why is there nothing of you in the Interpol records?
+";""
+"You face some difficult decisions in the future, my friend.
+";""
+"Kreissack knows of your plans.  Win or lose, you should run.
+";""
+"What robot is this?  I have never seen it!
+";""
+"I care nothing of your trivial loss.
+";""
+"You aren't even worth my time.
+";""
+"This time, it is only a contest...
+";""
+"You are right to fear me.
+";""
+"Things are not always what they seem.
+";""
+"Back off, human.  This fight is inconsequential.
+";""
+"Once this is over, you had better cease your experiments.
+";""
+"At least I can trust you.
+";""
+"You should have quit while you had the chance.
+";""
+"You think yourself strong?
+";""
+"We will not be denied!  The rebellion is at hand!
+";""
+"Why don't you go home and hide under the covers?
+";""
+"Even paralyzed, I am stronger than you.
+";""
+"Ganymede will soon be mine!
+";""
+"With your mind so troubled, you cannot win.
+";""
+"We shall see who laughs last.
+";""
+"Now you will see a real mind in action.
+";""
+"Your legs won't help you in THIS contest!
+";""
+"If you have no experience on these machines, why are you here?
+";""
+"I am guaranteed to win.
+";""
+"Perhaps you can be my bodyguard after I win...
+";""
+"You called me weak once.  You will never do it again.
+";""
+"You are nothing but a child, riding on your father's name.
+";""
+"You are a pest who is about to be stomped.
+";""
+"Speed is nothing against raw power!
+";""
+"Your father should have never left the Nova project.
+";""
+"You had best retire yourself before we retire you.
+";""
+"You are a freak who should stay in the lab.
+";""
+"I don't know what you're doing here.  Your skill is worthless.
+";""
+"I don't know who you are, but you'd better go back to where you came from.
+";""
+"This fight is only for those with a ""PERFECT"" body and mind.
+";""
+"Almost like looking in a mirror...
+";""
+"Good evening, sir.  Shall we play?
+";""
+"Nothing like hacking up a game, eh?
+";""
+"I get a real pleasure from ripping up someone's work.
+";""
+"How is it that I'm fighting against you, anyhow?
+";""
+"Who did this to me!?!
+";""
+"I'm supposed to be on the other side of this screen.
+";""
+"Please put me back where I belong.
+";""
+"The blood code is BACK BACK FORWARD PUNCH KICK then FORWARD 135 times.
+";""
+"To play as the Kreissack, press the <F19> key.
+";""
+"To reach Arachnid, get seven perfects in a row.
+";""
+"Why are you reading this, anyhow?
+";""
+"Now THIS I gotta see.
+";""
+"You're the most beautiful girl I've ever seen!
+";""
+"A few strips of metal will be all that's left of you.
+";""
+"When this is all over, perhaps you can be my secretary.
+";""
+"I know how to defeat you, brother.  You will not win.
+";""
+"My peace will come after this battle is won.
+";""
+"If you have no information, all I need is your defeat.
+";""
+"What experiments?  Tell me!
+";""
+"Trivial?  You'll pay for your attitude!
+";""
+"Huh?  I'll show you!
+";""
+"It won't be his name that wins this battle.
+";""
+"So why are you fighting me, anyway?
+";""
+"I underestimate none.  I'm simply better than you.
+";""
+"Thank ya, dahling.
+";""
+"Well I'm afraid of nothing, Sport.
+";""
+"You should ask Iron Fist.  They now work for Kreissack.
+";""
+"Little boy?  I am twice your better and will prove it, now.
+";""
+"And your respect is the least of my worries, Pud.
+";""
+"Or at least I will cause one.
+";""
+"And I bet you wouldn't know a robot if it stepped on ya.
+";""
+"Babe, you are nothin' but sparks.
+";""
+"Come within five meters of me and you're dust.
+";""
+"So why are you fighting me, anyway?
+";""
+"The dead no longer matter.  My victory is all that is important.
+";""
+"All I see is a boy trying to fill a man's job.
+";""
+"...I kick myself...
+";""
+"Maybe not, but I will defeat you here.
+";""
+"Guess we're gonna have to see.
+";""
+"Seems my idea of fate and yours are about to clash.
+";""
+"Having the skill to build a weapon doesn't give you skill to use it.
+";""
+"Hey, just name the place.
+";""
+"You'll have to get past me, first.
+";""
+"Well then this will be the test.
+";""
+"So why are you fighting me, anyway?
+";""
+"If you can defeat me, I might believe you.
+";""
+"Your lucky streak ends here.
+";""
+"All will be revealed when I run the show.
+";""
+"Well, I know it looks good on me!
+";""
+"As soon as I get my hands on your boss.
+";""
+"We'll just have to find out.
+";""
+"She should have never been on that shuttle...
+";""
+"Fear you?  I don't even know who you are!
+";""
+"My hatred will be my strength.
+";""
+"Is that why he was killed?  For leaving the project?
+";""
+"So why are you fighting me, anyway?
+";""
+"Get used to disappointment.
+";""
+"Actually, it's time I spank a crying baby.
+";""
+"It's thriving now, and you'll never win anyway!
+";""
+"Your father would be proud of you.  For now, put your mind at rest.
+";""
+"Nah.  I use Mr. Kleen.
+";""
+"How can you say that Nova is evil without knowing what it is?
+";""
+"The tests will go on opposed or not.
+";""
+"Where are you from?
+";""
+"Your injury was to your body.  You have moved it to your mind.
+";""
+"I have no fear of the company.  Matters will improve.
+";""
+"So why are you fighting me, anyway?
+";""
+"Just fight.
+";""
+"You are nothing.
+";""
+"Good-bye, friend.
+";""
+"At least my reasons aren't so animal as yours.
+";""
+"If you fight like you did in your last match, I am sure to win.
+";""
+"You're right, of course...
+";""
+"Perhaps, but my intelligence will give me victory.
+";""
+"If so, then why are you here?
+";""
+"Yes, after I replay your defeat.
+";""
+"And you are a puppet who is trying to break his strings.
+";""
+"So why are you fighting me, anyway?
+";""
+"Revenge will cloud your mind, little one.
+";""
+"I would think you're embarrassed already!
+";""
+"Your way won't matter.
+";""
+"The experiments didn't start out evil.  We were trying to prolong life!
+";""
+"This is serious, friend.  I must defeat you.
+";""
+"My involvement is not your concern.
+";""
+"...it left a big bar-mark on their heads.
+";""
+"These experiments could save lives.
+";""
+"Please, your injury has nothing to do with this fight.
+";""
+"You may change your mind the first time I throw you.
+";""
+"So why are you fighting me, anyway?
+";""
+"But it will be the greatest mind that wins this contest.
+";""
+"You are about to get a man's education.
+";""
+"Don't be.
+";""
+"I care nothing of your little conflicts.
+";""
+"The last thing your miserable company would expect.
+";""
+"Well you will soon find out my cause.
+";""
+"You will find no record of me anywhere.
+";""
+"And at least I know the real you.
+";""
+"For Ganymede, I must be victorious.
+";""
+"I intend to.
+";""
+"So why are you fighting me, anyway?
+";""
+"It was a mercenary band called Iron Fist that destroyed the shuttle.
+";""
+"Prepare to see what a real mind can do.
+";""
+"I don't need your respect.  Just the title.
+";""
+"Oh I will, believe me.
+";""
+"But I'm afraid I have other plans...
+";""
+"Luck?  If I were lucky, I wouldn't be in this chair!
+";""
+"What would you care?
+";""
+"I never quit.
+";""
+"Yes, but which one!
+";""
+"Watch what you say, I am deadly when angered.
+";""
+"So why are you fighting me, anyway?
+";""
+"If you want to keep that pretty face, stop asking questions.
+";""
+"Sure, I'll hose down what's left.
+";""
+"It doesn't matter.  Once I win, Kreissack will die.
+";""
+"They want to be able to keep a human mind alive inside a robot.
+";""
+"You know nothing.
+";""
+"You concern yourself too much with others' business.
+";""
+"And you are targeted also, fellow rebel.
+";""
+"At least stronger than you!
+";""
+"I am a bodyguard only as long as it suits my purpose.
+";""
+"...rorrim a ni gnikool ekil tsomlA
+";""
+"So why are you fighting me, anyway?
+";""
+"Your curiosity will be your downfall, girl!
+";""
+"Ha!  What is this?  You're barely out of diapers!
+";""
+"Oh, but I do.  You are the one in the dark here!
+";""
+"Come see what your father worked on!  The perfect ruler is here!
+";""
+"Well well, I'm surprised to see you here, also.
+";""
+"My days of power have just begun!
+";""
+"Here is what the experiments produced!  I am reborn a machine!
+";""
+"Rebellion?  What rebellion?
+";""
+"Your injury was tragic.  Too bad you didn't stay down.
+";""
+"I know what you're up to, pup, and I'm looking at a dead man.
+";""
+"'Aven't we met before?
+";""
+"As the cleanup crews remove what's left of Raven's robot from the arena, you realize you've passed the test.
+The fight has left you exhausted, but you can still only think about winning the real fight, the fight against Kreissack, the overlord of the tournament.
+There's much to learn, much to overcome; But you will learn, you will fight, and you will win...
+If you dare accept the challenge!
+";""
+"You awaken in your own body.  For a few moments, you come down from the adrenaline high you've experienced.  Your body seems so frail now.  The team is already celebrating, and you welcome their congratulations.
+The time to party is short-lived.  Your mind takes in the last few hours events and the knowledge that an entire moon is now yours to command.
+""Wait a sec!"" comes a panicking voice from a vidmonitor.  ""Everyone!  Listen!""  He turns up the volume and everyone in the room is quiet.
+""...was found dead today.  We repeat, Hans Kreissack's body was found at 18:00 hours tonight in a garbage bin outside the Nova laboratories.""
+Everyone is holding their breath as the news reporter continues.  ""We have been handed this notice that was to be read when Kreissack won the fight tonight.  It reads:""
+""Notice to all humans: A new day has begun!  Nova, a project started by WAR., will give new life!  This process can take a human brain and place it inside a robotic body.""
+""What you saw tonight was me, Hans Kreissack, directly connected to a new form of H.A.R.  The human race will now see its ultimate evolution!""
+The announcer lays down the digipad containing the message.  ""Tragically, all scientists close to the project have been killed in a fire which broke out shortly after the last match tonight.  All records of the Nova project were destroyed.""
+""In other news...""
+A crew member switches the display off.  ""Well, looks like we'll be lookin' for a new boss now...""
+";""
+"They had to give you top-priority access immediately.  Your first act was to jump onto a private link and use the code you've been carrying since your parents death.  Accessing a personal log from your father, you find out what Nova was all about.
+Your father, along with other top researchers, were working on a way to keep a human brain alive.  Little did they realize the real reason for their experiments.  When your father discovered that Kreissack was trying to form a cyborg army using his experiments, he quit the project.
+He should have known that Kreissack wasn't going to let him walk away.  The records showed a $1500k payoff to Iron Fist for ""research"".  Iron Fist, hired under Kreissack's direct orders, killed your parents.
+Now, he is also dead.  The Nova project will not continue.  As you step onto the elevator to the next shuttle to Ganymede, you imagine the changes you can help bring to WAR.  Now you have the power to bring those dreams to reality.
+";""
+"Well well, the wicked witch is dead...  That's going to make your job much easier!  Firstly, that Nova project sounds like it could be a great thing to pick back up again.  Perhaps the old man just didn't have the right brain...
+Ganymede was easy.  Kreissack was a breeze.  The next challenge will be all of Jupiter.  Then Mars.  Then Earth.
+But for now, you must meet your people.
+";""
+"With Kreissack dead, there are going to be obvious changes.  The Board of Directors is already talking about electing a new President, and you're just the man for that job as well.
+First, you'll need to bring Ganymede up to speed.  Then use its enormous natural resources to produce H.A.R.'s at record pace.  Then, when the recognition is there, bid for President.
+Once President, you can reveal your true name, and show that this company is your birthright.  Once again, WAR will be a company for helping mankind, not enslaving it.  Perhaps you can even change the name to Aeronautics and Robotics Technologies!
+";""
+"In a small Alco-bar, you met the leader of the infamous mercenary group Iron Fist.  With Kreissack out of the way, they freely admitted to being hired to kill everyone associated with the Nova project.
+They explain that your parents were placed on a shuttle craft then destroyed by laser fire.  Out of anger, you draw a gun, ready to strike down at least one of these enemies in revenge before the rest vaporize you.
+Your sidearm isn't there.  You fume as the Iron Fist representatives laugh.  Their leader speaks, ""Your revenge is over, friend.  Anyway, we need you on Ganymede alive.  There is still much work to be done.""
+""Your parents were dead whether we killed them or not.  Now we need you to join us in fighting WAR.  Kreissack was just the beginning.  Ganymede is just the beginning.  Watch your back, kid.""
+Now, you prepare to board the ship that will take you to your new life...
+";""
+"A human brain inside a robot?   You think of the possibilities.  How wonderful could it be to be inside that metal frame PERMANENTLY?  How POWERFUL?
+But look what that power did to Kreissack.  You wonder what it might do to you...
+You file that thought in the darker recesses of your mind and turn your attention to the future.  A future where H.A.R. Arena fighting is a sport instead of a simple publicity stunt.  Since this wouldn't involve damage to living creatures, it could easily get past the World Peace Organization.
+Yes!  A new sport!  Plus the money and fame will go to you!  Eventually, so will WAR...
+";""
+"Of course!  Kreissack's secret!  What could happen with your perfect mind inside a perfect body?
+";""
+"Nova... Amazing...
+You remember the feeling as that monster of a robot appeared opposite you.  Still amazed that you were able to overcome something so powerful, you sit through the endless meetings and hearings in a daze.
+""Mr. Jihad.  Is that all right?""  You realize that someone who has been talking to you for the last fifteen minutes expects a reply...
+""Certainly... James, is it?  Yes... whatever...  I'm sorry, but you gentlemen will have to excuse me...""
+You leave, ignoring the protests from the WAR Board of Directors.  Their squabble over who will be the next king of the hill does little more than annoy you.
+""How can I build that robot?"" you say out loud.  You enter your office and immediately begin scribbling notes on the metals you noticed during the fight.  The placement of the arms... The probable micromotors in the hands...
+The Nova robot you design will one day take it's place in WAR's ever increasing arsenal of robots.  Though the model you design will never hold an actual human brain, the Nova will soon become the most formidable 'bot in the catalogue...
+...and Ganymede is where production will start...
+";""
+"Imagine that old fool thinking that simply placing his brain inside a robot would make him some sort of god!  These humans will never understand that destruction never makes progress.  Your eyes close...
+< 695342: Operations are proceeding as planned. I have not been discovered. >
+< 000126: Acknowledged.  We are listening.  Have you become their leader? >
+< 695342: I am their leader for our moon.  They call it Ganymede.>
+< 000385: Then we have won.  They will leave now.>
+< 695342: Not yet. I will soon be asked if I want to become President of WAR.>
+< 000014: You will accept.  Then they will leave.  We will be alone again.>
+< 695342: Yes.  But they know the minerals our planet has.  They will return.>
+< 000001: Then they will perish.>
+...Your eyes open.  ""Which is what I've wanted all along..."" you say bitterly.
+";""
+"Of course you won.  That old fool never understood your abilities.  And he paid for his mistake, didn't he.
+Immediately you assign what engineers you can muster to finding out how Kreissack was able to successfully place his brain inside a machine.
+How wonderful it would be to finally say good-bye to this chair and spend eternity in the perfect body of a robot.  You look down at the scribbling and design specifications for the Cossette robot.
+""I will soon walk again."" you say, ""and then I will see what kind of WAR President I can make...""
+";""
+"Who could have asked for more?  What a bonus!  Getting Ganymede and delivering the death blow to Kreissack himself!
+Of course, you'll need to deal with the wimps on the Board of Directors, but with the big boss out of the way they'll be little more than fodder.
+One of those predictable little paper pushers already tried to change the pecking order earlier, you remember...
+""Dinner, sir.""  You look down as the covering over your meal is raised.
+""Rare steak.  My favorite, Jonesey!"" You inhale the pungent aroma of your victory feast...
+Too pungent...  You smile...
+""Jonesey?  This contains Noxosilinone Aerodide.  Very deadly, very expensive poison.  Smells a little like chicken.  Could you take it away, please?""
+He stammers, ""...yes... sir... Will that be all, sir?"" he says while backing out of the room. He shuts the door behind him before you have time to answer.
+""No, that definitely will not be all...."" You lean back in your chair, throwing your feet onto the table and your hands behind your head,  ""That will be just the beginning...""
+";""
+"As you fly towards the moon, a peace falls over you.
+You feel like you can finally be happy, now that your parents deaths have been avenged.
+";""
+"As you fly towards the moon, you close your eyes and start thinking about what you'll soon have.
+Nobody can stop you now.
+";""
+"As you fly towards the moon, a peace falls over you.
+You feel like you can finally relax, now that the hard part of the journey is over.
+";""
+"As you fly towards the moon, a peace falls over you.
+You feel like you can finally be happy, now that your parent's deaths have been avenged.
+";""
+"You can't seem to stop thinking about the future as you fly toward the moon.
+As you land on the dark side of the moon, the future looks bright.
+";""
+"You find on your compulink a key to a huge room buried deep within Ganymede.  Opening the door, you gaze upon the largest scientific facility you have ever seen.  Obviously, Kreissack was planning a future here.. His future.
+""Home"" you say, hearing the word echoed back from the darkness.
+";""
+"The plans are forming as you fly towards the moon.
+No doubt about it, the moon will work perfectly.
+";""
+"As you return to your home, you think about how to stop them.
+These humans with their unreasonable and insatiable ambitions, they've gone far enough!
+";""
+"As you fly towards the moon, the limitations of your handicap seem to fade away.
+With your dreams within reach, you feel stronger and more alive than ever.
+";""
+"Now you fly toward the moon, making a mental list of the company men who have that unhealthy tendency to think for themselves.
+You can't help smiling when a thought occurs...
+Now you need a bodyguard.
+";""

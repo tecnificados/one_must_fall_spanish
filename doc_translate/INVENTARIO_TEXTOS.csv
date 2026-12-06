@@ -1,0 +1,28 @@
+﻿Pantalla o sección;Cómo llegar;Recurso;Índice o rango;Estado;Observaciones
+Selector de arranque;Ejecutar run_translate.bat;SETUP.EXE y recursos asociados;;Visto en DOSBox;Regular Game, Network/Modem Game, Instructions y Exit. Falta localizar los rótulos dentro de los recursos
+Logotipo inicial;Arrancar el juego;INTRO.BK;;Visto en DOSBox;Recurso gráfico candidato. El logotipo aparece antes del menú
+Menú principal;Regular Game o arranque directo del juego;ENGLISH.DAT;248-257;Confirmado en DOSBox;Se cotejaron los diez rótulos. El usuario confirmó la alineación de las tildes y que QUIT reaparece al restaurar los archivos originales. La recompilación recuperó SALIR en la entrada 257
+Ayuda integrada;Menú principal > AYUDA o pausa > Help;ENGLISH.DAT;0-19 / 198-199 / 313;Primera página verificada en DOSBox;Primera página en castellano, sin cortes y con repertorio comprobado en ambos tamaños. Tildes visibles, con trazo poco definido. Se confirmó el paso a la segunda página en inglés. Los bloques 13 a 19 contienen texto de muestra cuya visibilidad queda por verificar
+Selección de piloto;Menú principal > One Player Game;ENGLISH.DAT;20-30 / 135-145 / 187 / 216-218;Identificado en catálogo;Nombres, biografías, título y atributos. Las condiciones de aparición varían por piloto
+Selección de robot;One Player Game > elegir piloto;ENGLISH.DAT;31-41 / 186 / 492-502;Identificado en catálogo;Nombres y título de selección. Las fichas de movimientos se localizan en el bloque de robots
+Arena y presentación;One Player Game > elegir piloto y robot;ENGLISH.DAT y ARENA0.BK a ARENA4.BK;56-75 / 197 / 200;Identificado en catálogo;Nombres, descripciones, entrada a la arena y VS. Falta localizar los avisos visuales de comienzo y fin de ronda
+Marcador de combate y bonificaciones;One Player Game > disputar y terminar un asalto;ENGLISH.DAT;201-206;Identificado en catálogo;Golpes consecutivos, combos, asalto perfecto y bonificaciones
+Pausa y confirmaciones;Durante el combate > Esc;ENGLISH.DAT;211-213 / 307-323;Identificado en catálogo;Pausa, acciones de salida, continuación y opciones
+Noticias y resultado narrativo;One Player Game > completar un combate y continuar;ENGLISH.DAT y NEWSROOM.BK;76-134;Identificado en catálogo;El texto depende del resultado y usa variables como ~1 y ~2. Falta cotejar la secuencia en juego
+Clasificación;Menú principal > Scoreboard;ENGLISH.DAT;194-196 / 256;Identificado en catálogo;Cabecera, paginación y columnas
+Opciones de juego;Menú principal > Gameplay > Advanced Options;ENGLISH.DAT;228-239 / 258-306;Identificado en catálogo;Opciones de asaltos, velocidad, modos y dificultad según la pantalla
+Configuración y controles;Menú principal > Configuration > Player Input o Video Options;ENGLISH.DAT;214-215 / 324-411 / 412-443 / 637-746;Identificado en catálogo;Rangos de búsqueda para valores, vídeo, sonido y teclas. Falta distinguir los bloques de configuración externa
+Diálogos arcade;One Player Game > presentación o encuentro de rivales;ENGLISH.DAT;747-990;Identificado en catálogo;Diálogos y condiciones de acceso pendientes de cotejo detallado
+Finales arcade;One Player Game > completar el modo con un piloto;ENGLISH.DAT y END*.BK;991-1012;Identificado en catálogo;Bloques de cierre y variantes por piloto. Asociación con imágenes pendiente
+Entrada y selección de torneo;Menú principal > Tournament Play > New Tournament;ENGLISH.DAT;190-192 / 221-227 / 444-491;Identificado en catálogo;Piloto, dificultad, inscripción y acciones de carga y creación
+Taller de torneos;Tournament Play > crear o cargar piloto > entrar en el taller;ENGLISH.DAT y MECHLAB.BK;448-479 / 489-636;Identificado en catálogo;Compra, venta, entrenamiento, mejoras, reparaciones e informes
+Torneo North American;Tournament Play > selector de torneo;NORTH_AM.TRN;;Recurso localizado;Campos de texto, rutas de aparición y comportamiento de partidas por inventariar
+Torneo Katushai;Tournament Play > selector de torneo;KATUSHAI.TRN;;Recurso localizado;Campos de texto, rutas de aparición y comportamiento de partidas por inventariar
+Torneo War;Tournament Play > selector de torneo;WAR.TRN;;Recurso localizado;Campos de texto, rutas de aparición y comportamiento de partidas por inventariar
+Torneo World;Tournament Play > selector de torneo;WORLD.TRN;;Recurso localizado;Campos de texto, rutas de aparición y comportamiento de partidas por inventariar
+Red y módem;Selector de arranque > Network/Modem Game;ENGLISH.DAT / NET*.EXE / NET*.PCX / MODEMS.TXT;149-150 / 172-179 / 181-185;Recurso localizado;Hay mensajes de red en el catálogo. Falta localizar textos propios de cada utilidad
+Instrucciones externas;Selector de arranque > Instructions;HELPME.EXE / HELPME.DOC / MANUAL.DOC;;Recurso localizado;Confirmar qué archivo abre la opción Instructions
+Pedidos y licencia;Selector de arranque o menú principal > Ordering Info;ORDER.EXE / ORDER*.DOC / LICENSE.DOC;253;Recurso localizado;La entrada del catálogo identifica la opción del menú. El contenido externo queda por comprobar
+Diagnósticos y avisos;Arranque o fallo de sonido, memoria, jugador o archivo;ENGLISH.DAT;146-176 / 207-210 / 240-247;Identificado en catálogo;Varios estados requieren condiciones especiales. Falta distinguir avisos internos y externos
+Glifos y texto gráfico;Pantallas de introducción, arena, torneos y créditos;GRAPHCHR.DAT / CHARSMAL.DAT / *.BK / *.PIC / *.PCX;;Recurso localizado;Las fuentes dibujan glifos. Falta localizar los rótulos integrados en gráficos
+Bloques vacíos o auxiliares;Consultar catálogo por índice;ENGLISH.DAT;42-55 / 188-189;Identificado en catálogo;Huecos del bloque de robots, nombre de archivo de salida y rótulos de personajes secretos
