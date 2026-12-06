@@ -41,11 +41,13 @@ El volcado inglés muestra comandos de tamaño, ancho, color y espaciado. Manten
 
 [restore.bat](../restore.bat) copia `ENGLISH.DAT`, `GRAPHCHR.DAT` y `CHARSMAL.DAT` desde la raíz a `prueba_translate/` y compara cada destino byte a byte. El usuario verificó que el menú volvió a mostrar «QUIT». [backToTheTranslation.bat](../backToTheTranslation.bat) ejecuta el compilador con Python 3. Se comprobó que la recompilación reprodujo los tres recursos traducidos y que la entrada 257 volvió a contener `SALIRa`.
 
-Huellas SHA-256 del lote de prueba recompilado tras corregir la alineación.
+El lote de la fase 2 ocupa 92.122 bytes y se verificó que el resultado de compilar el catálogo coincide byte a byte con `prueba_translate/ENGLISH.DAT`. Las biografías del selector están en las entradas 135 a 144 y se ajustaron a un máximo estimado de cinco líneas a partir de la captura de Crystal. La entrada 145 es un texto auxiliar del jefe. En la pantalla VS., la captura de Crystal contra Christian permitió identificar los parlamentos 752 y 903.
+
+Huellas SHA-256 de los recursos de la copia de prueba con el lote actual.
 
 | Archivo en `prueba_translate/` | SHA-256 |
 | --- | --- |
-| `ENGLISH.DAT` | `15AD87D7E0930ED1C84E2EA76F45435CD057B4FC5CB7A7221FD6CCFA203E7136` |
+| `ENGLISH.DAT` | `B09D19A8DD1C146764086512CF77AD62ADBE9CB9005E151A6B9DADB8A0206B21` |
 | `GRAPHCHR.DAT` | `EB71FE2751C4C6C83C207A7811D039A28E20AACC06883A315035A1D567592473` |
 | `CHARSMAL.DAT` | `C5091EA0CB3218704E596701BE6650C73CEB6571B0FDA14B35C1FBD614ACE4BC` |
 

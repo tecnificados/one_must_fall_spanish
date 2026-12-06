@@ -399,27 +399,38 @@ Example: Perform Jaguar's Concussion Cannon by pressing down-back-punch.
 "a few lucky blows like this one, I think ~1 would have pulled this one off.
 ";""
 "Forced to fend for herself after her parents mysterious death, Crystal's determination has earned great respect.
-";""
+";"TRAS LA MISTERIOSA MUERTE DE SUS PADRES, CRYSTAL SALIÓ ADELANTE SOLA. SU TESÓN LE GRANJEÓ GRAN RESPETO.
+"
 "Although he is the youngest competitor in tournament history, Steffan fights with skill beyond his years.
-";""
+";"ES EL MÁS JOVEN DE LA HISTORIA DEL TORNEO, PERO STEFFAN PELEA CON UNA PERICIA IMPROPIA DE SU EDAD.
+"
 "Recruited by Raven for his outstanding kickboxing skills, Milano's speed and dexterity are legendary.
-";""
+";"RAVEN FICHÓ A MILANO POR SU TALENTO EN KICKBOXING. SU RAPIDEZ Y SU DESTREZA SON LEGENDARIAS.
+"
 "Christian's aggressive style strikes fear in the minds of competitors and desire in the hearts of many young women.
-";""
+";"EL ESTILO AGRESIVO DE CHRISTIAN ASUSTA A SUS RIVALES Y DESPIERTA EL DESEO DE MUCHAS JÓVENES.
+"
 "Over his many years of competition, Shirro has developed unrivaled power, yet retains a youthful sense of humor.
-";""
+";"TRAS AÑOS COMPITIENDO, SHIRRO TIENE UNA FUERZA SIN RIVAL Y CONSERVA SU HUMOR JUVENIL.
+"
 "His calculating and devious nature along with well-rounded abilities often intimidate Jean-Paul's opponents.
-";""
+";"JEAN-PAUL INTIMIDA A SUS RIVALES CON SU ASTUCIA, SU FRIALDAD Y SU DOMINIO DE LA LUCHA.
+"
 "A retired triathlete, Ibrahim's patience and honesty have made him a valued mentor to many aspiring competitors.
-";""
+";"EXTRIATLETA, IBRAHIM ES UN MENTOR MUY QUERIDO POR SU PACIENCIA Y HONRADEZ CON LOS ASPIRANTES.
+"
 "Angel's past is shrouded in mystery.  Aside from her reclusive disposition and strong will, little is known of her.
-";""
+";"EL PASADO DE ANGEL ES UN MISTERIO. SE SABE QUE ES RESERVADA Y TIENE UNA GRAN FUERZA DE VOLUNTAD.
+"
 "A veteran fighter, Cossette has become cautious, defensive, and bitter after being crippled in the arena.
-";""
+";"TRAS QUEDAR INVÁLIDA EN LA ARENA, LA VETERANA COSSETTE SE VOLVIÓ CAUTA, DEFENSIVA Y RESENTIDA.
+"
 "As major Kreissack's bodyguard and right-hand man, Raven has beaten and humiliated many inside, and outside, the arena.
-";""
+";"RAVEN, GUARDAESPALDAS Y MANO DERECHA DEL MAYOR KREISSACK, HUMILLA A SUS RIVALES DENTRO Y FUERA.
+"
 "Boss guy's description.  This really won't be seen, but we'll make space for it anyway.
-";""
+";"DESCRIPCIÓN DEL JEFE. NO SE VERÁ, PERO LE RESERVAMOS UN HUECO.
+"
 "Sorry, this pilot is available only in the full version of the game.  See ORDERING INFO in the main menu.
 ";""
 "Sorry, this robot is available only in the full version of the game.  See ORDERING INFO in the main menu.
@@ -539,9 +550,11 @@ PRESS <ALT> G FOR THE GAMEPLAY MENU
 PRESS <ALT> G FOR THE GAMEPLAY MENU
 ";""
 "CHOOSE YOUR ROBOT
-";""
+";"ELIGE ROBOT
+"
 "CHOOSE YOUR PILOT
-";""
+";"ELIGE PILOTO
+"
 "OMF_END.BIN
 ";""
 "FIRE
@@ -553,15 +566,20 @@ PRESS <ALT> G FOR THE GAMEPLAY MENU
 "ENTER PILOT'S NAME
 ";""
 "WITH
-";""
+";"CON
+"
 "SCOREBOARD -
-";""
+";"CLASIFICACIÓN -
+"
 " %d of %d
-";""
+";" %d de %d
+"
 "PLAYER NAME       ROBOT    PILOT          SCORE
-";""
+";"JUGADOR           ROBOT    PILOTO         PTS.
+"
 "ENTERING THE ARENA
-";""
+";"ENTRANDO EN LA ARENA
+"
 "Press PGDN or PGUP to change page
 Press ESC to exit help
 ";""
@@ -570,17 +588,23 @@ Press ESC to exit help
 "VS.
 ";""
 " CONSECUTIVE HITS
-";""
+";" GOLPES SEGUIDOS
+"
 " HIT COMBO
-";""
+";" GOLPES EN COMBO
+"
 "PERFECT ROUND
-";""
+";"ASALTO PERFECTO
+"
 "VITALITY
-";""
+";"VITALIDAD
+"
 "SCRAP BONUS
-";""
+";"BONO POR DESGUACE
+"
 "DESTRUCTION BONUS
-";""
+";"BONO POR DESTRUCCIÓN
+"
 "Type OMF to start game.
 
 ";""
@@ -596,21 +620,29 @@ Press ESC to exit help
 "GAME PAUSED
 
 PRESS ANY KEY TO CONTINUE
-";""
+";"PAUSA
+
+PULSA UNA TECLA PARA SEGUIR
+"
 "Are you sure you want to quit this game?
-";""
+";"¿Seguro que quieres salir?
+"
 "Do you wish to continue?
-";""
+";"¿Quieres continuar?
+"
 "CALIBRATE JOYSTICK
 ";""
 "Calibrate joystick by moving in a complete circle.  Letting joystick 'rest' in center should cause center button to be pressed.  Press ESC to abort or joystick button to accept.
 ";""
 "POWER
-";""
+";"POTENCIA
+"
 "AGILITY
-";""
+";"AGILIDAD
+"
 "ENDURANCE
-";""
+";"RESISTENCIA
+"
 "NORMAL
 ";""
 "HYPER
@@ -632,25 +664,33 @@ PRESS ANY KEY TO CONTINUE
 "NO
 ";""
 "YES
-";""
+";"SÍ
+"
 "OFF
-";""
+";"NO
+"
 "ON
-";""
+";"SÍ
+"
 "FASTEST
-";""
+";"MÁXIMA
+"
 "SLOWEST
-";""
+";"MÍNIMA
+"
 "ONE ROUNDa
-";""
+";"UN ASALTOa
+"
 "NORMAL
 ";""
 "LOW
-";""
+";"BAJA
+"
 "NORMAL
 ";""
 "FAST
-";""
+";"RÁPIDA
+"
 "Sorry, HYPER mode is available only in the full version of the game.  See ORDERING INFO in the main menu. 
 
 Press any key to continue.
@@ -704,137 +744,201 @@ PRESS ANY KEY TO CONTINUE
 ";"SALIRa
 "
 "ADVANCED OPTIONS
-";""
+";"OPCIONES AVANZADAS
+"
 "REHIT MODE %sa
-";""
+";"GOLPES EN AIRE %sa
+"
 "DEF. THROWS %sa
-";""
+";"AGARRE EN GUARDIA %sa
+"
 "THROW RANGE %i%%a
-";""
+";"ALCANCE AGARRE %i%%a
+"
 "JUMP HEIGHT %i%%a
-";""
+";"ALTURA DE SALTO %i%%a
+"
 "HIT PAUSE %ia
-";""
+";"PAUSA AL GOLPEAR %ia
+"
 "VITALITY x %i%%a
-";""
+";"VITALIDAD x %i%%a
+"
 "KNOCK DOWN %sa
-";""
+";"DERRIBO %sa
+"
 "BLOCK DAMAGE %i%%a
-";""
+";"DAÑO EN BLOQUEO %i%%a
+"
 "ENHANCE %s
-";""
+";"MEJORAS %s
+"
 "DONEa
-";""
+";"VOLVERa
+"
 "NONE
-";""
+";"NINGUNA
+"
 "LEVEL 1
-";""
+";"NIVEL 1
+"
 "LEVEL 2
-";""
+";"NIVEL 2
+"
 "NONE
-";""
+";"NINGUNO
+"
 "KICKS
-";""
+";"PATADAS
+"
 "PUNCHES
-";""
+";"PUÑETAZOS
+"
 "BOTH
-";""
+";"AMBOS
+"
 "This will allow multiple hits to an airborne enemy.  However, after a move has connected it can no longer rehit.  If you mix up your moves, you can get some wild ""juggling"" combos.  ""Extra"" hits will inflict only 60% damage.
-";""
+";"Permite encadenar golpes contra un rival en el aire. Cada ataque solo puede acertar una vez en el mismo combo. Varía los ataques para mantener al rival en el aire. Los golpes extra causan un 60% de daño.
+"
 "Allow player to throw enemy from a defensive (back) position.
-";""
+";"Permite agarrar al rival mientras mantienes la guardia (atrás).
+"
 "Change the distance from which a player can throw his enemy (Defaults to 100%).
-";""
+";"Ajusta la distancia máxima de los agarres. El valor inicial es 100%.
+"
 "Change the height of the players jumps (Defaults to 100%).  This has no effect in tournament mode.
-";""
+";"Ajusta la altura de los saltos. El valor inicial es 100%. No se aplica en torneos.
+"
 "This effects the amount of time the game pauses during a hit or a block (Defaults to 4).
-";""
+";"Ajusta cuánto se detiene el juego al acertar o bloquear un golpe. El valor inicial es 4.
+"
 "This will effect the amount of hits a player can take.  Increasing this will allow for longer matches (Defaults to 100%).  This has no effect in tournament mode.
-";""
+";"Aumentar la vitalidad alarga los combates. El valor inicial es 100%. No se aplica en torneos.
+"
 "This will make the indicated jumping move knock down the opponent when it hits.
-";""
+";"El ataque en salto indicado derriba al rival si acierta.
+"
 "This will cause damage to be inflicted when any move is blocked.
-";""
+";"Los ataques bloqueados también infligen daño.
+"
 "This will automaticaly enhance both robots in a network game to the level specified.
-";""
+";"Aplica el nivel de mejora indicado a ambos robots en partidas en red.
+"
 "Exit ADVANCED OPTIONS.
-";""
+";"Sal de las OPCIONES AVANZADAS.
+"
 "GAMEPLAY
-";""
+";"OPCIONES DE JUEGO
+"
 "SPEED %sa
-";""
+";"VELOCIDAD %sa
+"
 "FIGHT MODE %sa
-";""
+";"MODO DE COMBATE %sa
+"
 "POWER 1 %sa
-";""
+";"POTENCIA 1 %sa
+"
 "POWER 2 %sa
-";""
+";"POTENCIA 2 %sa
+"
 "HAZARDS %sa
-";""
+";"PELIGROS %sa
+"
 "%sa
 ";""
 "BEST %i OF %ia
-";""
+";"GANA %i DE %ia
+"
 "ADVANCED OPTIONSa
-";""
+";"OPCIONES AVANZADASa
+"
 "CONFIGURATIONa
-";""
+";"CONFIGURACIÓNa
+"
 "DONEa
-";""
+";"VOLVERa
+"
 "Change the overall speed of the game.  Press left and right to change.
-";""
+";"Ajusta la velocidad del juego con izquierda y derecha.
+"
 "Fight mode can be either NORMAL or HYPER.  Hyper mode will enhance your special moves.  Check the robot description section of help for more information.
-";""
+";"Elige entre NORMAL e HYPER. HYPER potencia los ataques especiales. Consulta las fichas de robots en AYUDA.
+"
 "Change the power of player 1's hits and throws.  This setting will take effect only in two player games.  Press left and right to change.
-";""
+";"Ajusta con izquierda y derecha la potencia de los golpes y agarres del jugador 1. Solo se aplica en partidas de dos jugadores.
+"
 "Change the power of player 2's hits and throws.  This setting will take effect only in two player games.  Press left and right to change.
-";""
+";"Ajusta con izquierda y derecha la potencia de los golpes y agarres del jugador 2. Solo se aplica en partidas de dos jugadores.
+"
 "Some arenas have dangerous environments:  spikes, electricity, fighter planes, and the like.  This option turns them on and off.
-";""
+";"Activa o desactiva peligros en algunas arenas, como pinchos, descargas y aviones de combate.
+"
 "This determines how well the computer fights in a one player game.  This has no effect on two player games.  Press left and right to change.
-";""
+";"Ajusta la dificultad de la CPU con izquierda y derecha. Solo se aplica en partidas de un jugador.
+"
 "This will set up matches so that they are one round, best two out of three rounds, or best three out of five rounds.
-";""
+";"Elige entre un asalto, dos victorias de tres asaltos o tres victorias de cinco.
+"
 "Do I really have to tell you what this is?
-";""
+";"¿De verdad tengo que explicarte para qué sirve?
+"
 "Set various game options.
-";""
+";"Ajusta varias opciones del juego.
+"
 "Go back to the main menu.
-";""
+";"Vuelve al menú principal.
+"
 "OMF 2097
 ";""
 "RETURN TO GAMEa
-";""
+";"VOLVER AL COMBATEa
+"
 "SOUND %sa
-";""
+";"SONIDO %sa
+"
 "MUSIC %sa
-";""
+";"MÚSICA %sa
+"
 "SPEED %sa
-";""
+";"VELOCIDAD %sa
+"
 "VIDEO OPTIONSa
-";""
+";"OPCIONES DE VÍDEOa
+"
 "HELPa
-";""
+";"AYUDAa
+"
 "QUITa
-";""
+";"SALIRa
+"
 "FORFEITa
-";""
+";"RENDIRSEa
+"
 "Continue fighting.
-";""
+";"Sigue combatiendo.
+"
 "Raise or lower the volume of all sound effects.  Press left or right to change.
-";""
+";"Ajusta el volumen de los efectos con izquierda y derecha.
+"
 "Raise or lower the volume of music.  Press left or right to change.
-";""
+";"Ajusta el volumen de la música con izquierda y derecha.
+"
 "Change the speed of the game when in the arena.  Press left or right to change.
-";""
+";"Ajusta la velocidad del combate en la arena con izquierda y derecha.
+"
 "These are miscellaneous options for visual effects and detail levels.
-";""
+";"Ajusta los efectos visuales y el nivel de detalle.
+"
 "Obtain detailed and thorough explanation of the various options for which you may need a detailed and thorough explanation.
-";""
+";"Consulta una explicación detallada de las opciones que necesitan una explicación detallada.
+"
 "Quit game and return to main menu.
-";""
+";"Sal de la partida y vuelve al menú principal.
+"
 "You will lose the match and still pay for repairs on your robot.
-";""
+";"Perderás el combate y tendrás que pagar la reparación de tu robot.
+"
 "\x7F|||||||
 ";""
 "\x7F\x7F||||||

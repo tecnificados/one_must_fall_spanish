@@ -6,6 +6,8 @@ Proyecto de traducción al castellano del juego original de DOS. El primer objet
 
 En Windows, abre [run_translate.bat](run_translate.bat) y elige **Regular Game** si aparece el selector de arranque. El lanzador usa DOSBox Staging 0.83.0 y ejecuta `OMF.EXE` desde `prueba_translate/`. En el menú principal del lote de prueba deben aparecer **UN JUGADOR**, **CONFIGURACIÓN**, **AYUDA**, **CLASIFICACIÓN** y **SALIR**.
 
+El lote actual permite revisar **OPCIONES DE JUEGO → OPCIONES AVANZADAS**, las biografías y atributos de **UN JUGADOR → ELIGE PILOTO**, la selección de robot, la pausa con Esc, los avisos y bonificaciones de combate y **CLASIFICACIÓN**. El [plan de traducción](doc_translate/PLAN_TRADUCCION.md#primer-lote-de-la-fase-2) detalla las comprobaciones pendientes.
+
 Abre **AYUDA** desde ese menú. La primera página incluye temporalmente la misma línea de caracteres españoles bajo el título y al final, una en cada tamaño de letra. El usuario confirmó que se puede avanzar a la segunda página, que sigue en inglés hasta el lote de ayuda.
 
 El usuario ha confirmado que los rótulos acentuados del menú se ven bien tras el ajuste de la línea base. En la ayuda, los caracteres son legibles en ambos tamaños y el trazo de las tildes se ve sobre las letras, aunque cuesta distinguir su forma.
@@ -36,9 +38,10 @@ Si la compilación falla, el BAT mantiene la ventana abierta y muestra el error.
 ## Estado actual
 
 - El archivo raíz `ENGLISH.DAT` se reconstruyó byte a byte antes de generar la variante. Su SHA-256 es `42C5F40976C5ABC1D16190B9555336DF282F7DCA2C01C7B2DB2266DEF35EF349`.
-- La variante inicial de «SALIR» tenía SHA-256 `DC3DA5DDD1FDC55B68D751838748D61548F1ED9A1BF914477A262F44064CB7B6`. El lote actual modifica la primera página de ayuda y los rótulos del menú principal, y añade glifos de prueba a las dos fuentes de la copia.
+- La variante inicial de «SALIR» tenía SHA-256 `DC3DA5DDD1FDC55B68D751838748D61548F1ED9A1BF914477A262F44064CB7B6`. El lote actual conserva la primera página de ayuda de prueba, el menú principal y los glifos de ambas fuentes, e incorpora los textos de la fase 2 compilados hasta hoy.
 - La instalación de referencia es la versión 2.1 para DOS, descargada de [DOS Games](https://dosgames.com/game/one-must-fall-2097) según el usuario. Se ha comprobado el repertorio español de prueba en las dos fuentes.
 - Las fases 0 y 1 están cerradas. El usuario comprobó el menú y la ayuda traducidos y confirmó que, tras restaurar los archivos originales, el juego volvió a mostrar «QUIT». El catálogo contiene 1.013 entradas, incluidas 15 vacías.
+- La fase 2 está en curso. El catálogo tiene 113 celdas en castellano, 11 del lote técnico y 102 de la fase 2. Una captura confirmó el título y los atributos del selector. Después se compilaron las diez biografías y el texto auxiliar del jefe. La fase 4 cubre los diálogos previos al combate, las noticias y los finales.
 
 ## Cómo editar el catálogo
 
@@ -50,6 +53,6 @@ Si hace falta reconstruir la prueba desde cero, ejecuta `python doc_translate/pr
 
 ## Traducción y revisión en pantalla
 
-1. La siguiente fase cubre opciones, selección de piloto y robot, mensajes de combate, resultados y clasificación. Los rótulos del menú principal ya están disponibles como punto de partida.
+1. Para cerrar la fase 2 queda completar los submenús de configuración, revisar los avisos y resultados pendientes y comprobar una partida en DOSBox hasta la pantalla de resultados.
 2. Codex traduce los textos extraídos por lotes, mantiene el glosario y entrega cada versión jugable con las pantallas que han cambiado y cómo llegar a ellas.
 3. El usuario revisa los textos en DOSBox y comunica la pantalla y el texto visible si detecta cortes, traducciones que necesitan ajuste o inglés residual. Codex corrige el catálogo, regenera la versión y registra el resultado.
