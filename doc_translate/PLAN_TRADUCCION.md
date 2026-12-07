@@ -8,7 +8,7 @@ El objetivo es jugar al original de DOS en español de España. La primera pasad
 | --- | --- | --- |
 | 0. Preparación | Identificar la versión y el origen de la instalación, registrar las huellas de los archivos, preparar una copia de trabajo y hacer un inventario por recurso y pantalla. | La copia arranca en DOSBox y hay un mapa inicial de los textos, con los de origen incierto marcados para investigar. |
 | 1. Prueba técnica | Compilar el catálogo CSV en un `ENGLISH.DAT` de prueba. Preparar una variante con menús y una página corta de ayuda para probar el formato y los caracteres españoles en las dos fuentes. | Una reconstrucción sin cambios coincide byte a byte. El usuario comprueba la variante en pantalla y se verifica la restauración del original en la copia. Queda registrada la correspondencia entre caracteres, bytes y glifos. |
-| 2. Interfaz y combate | Traducir menús, opciones, selección de piloto y robot, biografías del selector, mensajes de combate, resultados y marcadores visibles. Fijar el glosario con este primer lote. | Se recorren los menús y se juega una partida hasta los resultados. Se revisan cortes, alineación, indicadores y valores variables. |
+| 2. Interfaz y combate | Traducir menús, opciones, selección de piloto y robot, biografías del selector, mensajes de combate, rótulos dibujados en sprites como «Round» y «FIGHT», resultados y marcadores visibles. Fijar el glosario con este primer lote. | Se recorren los menús y se juega una partida hasta los resultados. Se revisan cortes, alineación, indicadores, valores variables y los rótulos al inicio de cada asalto. |
 | 3. Ayuda y controles | Traducir la ayuda integrada, instrucciones, movimientos y consejos. | Se revisan todas las páginas en pantalla, con sus saltos de línea, formato y referencias a teclas. |
 | 4. Arcade y narrativa | Traducir los diálogos, las noticias y los finales que aparezcan durante el modo arcade. | Se comprueban las variantes accesibles y se registra cómo activar cada escena. Las que queden sin reproducir figuran como pendientes. |
 | 5. Torneos | Traducir selección, taller, mejoras, avisos, descripciones, diálogos y desenlaces de los cuatro torneos. Revisar qué cadenas proceden de los `.TRN`. | Se verifica el flujo de inscripción, combate y guardado y carga en cada torneo, con partidas nuevas y partidas previas de prueba cuando proceda. |
@@ -43,6 +43,13 @@ La [captura del selector](../capturas_translate/Captura%20de%20pantalla%202026-1
 - **CLASIFICACIÓN.** Revisar que las columnas coincidan con los datos y que se vea el indicador de página.
 
 El glosario inicial usa «piloto» para *pilot*, «robot» para *robot*, «asalto» para *round*, «agarre» para *throw*, «derribo» para *knock down*, «vitalidad» para *vitality* y «clasificación» para *scoreboard*. Quedan por completar los submenús de configuración y por revisar los avisos restantes, los resultados y el recorrido completo en DOSBox.
+
+## Rótulos de combate dibujados en sprites
+
+- Localizar el recurso, la animación y los fotogramas de «Round» y «FIGHT», observados por el usuario al iniciar un asalto. Registrar si el número del asalto forma parte del sprite o se dibuja aparte, y qué arenas y modos comparten el recurso.
+- Extraer los sprites, preparar versiones con «ASALTO» y «¡LUCHA!» como propuestas iniciales y reinsertarlas en la copia de prueba. Conservar la paleta, la transparencia, la posición y la duración de la animación. Si el texto exige cambiar las dimensiones, comprobar que cabe y mantiene su alineación.
+- Verificar en DOSBox el primer asalto y uno posterior, incluida la numeración, la legibilidad y el momento de aparición. Comprobar la secuencia en cada variante de recurso localizada y registrar los archivos modificados para incluirlos en la compilación, la entrega y la restauración.
+- En la fase 6, inventariar los demás rótulos dibujados que sigan en inglés y registrar su pantalla, recurso y estado.
 
 ## Criterios de traducción y revisión
 
