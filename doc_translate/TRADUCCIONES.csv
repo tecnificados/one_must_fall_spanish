@@ -631,9 +631,11 @@ PULSA UNA TECLA PARA SEGUIR
 ";"¿Quieres continuar?
 "
 "CALIBRATE JOYSTICK
-";""
+";"CALIBRAR JOYSTICK
+"
 "Calibrate joystick by moving in a complete circle.  Letting joystick 'rest' in center should cause center button to be pressed.  Press ESC to abort or joystick button to accept.
-";""
+";"Mueve el joystick en círculo. Al soltarlo en el centro, debe iluminarse el indicador central. Pulsa Esc para cancelar o el botón del joystick para aceptar.
+"
 "POWER
 ";"POTENCIA
 "
@@ -831,16 +833,16 @@ PRESS ANY KEY TO CONTINUE
 ";"OPCIONES DE JUEGO
 "
 "SPEED %sa
-";"VELOCIDAD %sa
+";"RITMO %sa
 "
 "FIGHT MODE %sa
-";"MODO DE COMBATE %sa
+";"MODO %sa
 "
 "POWER 1 %sa
-";"POTENCIA 1 %sa
+";"DAÑO 1 %sa
 "
 "POWER 2 %sa
-";"POTENCIA 2 %sa
+";"DAÑO 2 %sa
 "
 "HAZARDS %sa
 ";"PELIGROS %sa
@@ -901,7 +903,7 @@ PRESS ANY KEY TO CONTINUE
 ";"MÚSICA %sa
 "
 "SPEED %sa
-";"VELOCIDAD %sa
+";"RITMO %sa
 "
 "VIDEO OPTIONSa
 ";"OPCIONES DE VÍDEOa
@@ -992,85 +994,125 @@ PRESS ANY KEY TO CONTINUE
 "CPU: ULTIMATE
 ";""
 "CUSTOM KEYBOARD SETUP
-";""
+";"TECLADO PERSONALIZADO
+"
 "JUMP UP
-";""
+";"SALTO VERTICAL
+"
 "JUMP RIGHT
-";""
+";"SALTO A LA DERECHA
+"
 "WALK RIGHT
-";""
+";"PASO A LA DERECHA
+"
 "DUCK FORWARD
-";""
+";"AGACHARSE DELANTE
+"
 "DUCK
-";""
+";"AGACHARSE
+"
 "DUCK BACK
-";""
+";"AGACHARSE ATRÁS
+"
 "WALK BACK
-";""
+";"PASO ATRÁS
+"
 "JUMP LEFT
-";""
+";"SALTO A LA IZQUIERDA
+"
 "PUNCH
-";""
+";"PUÑETAZO
+"
 "KICK
-";""
+";"PATADA
+"
 "DONEa
-";""
+";"VOLVERa
+"
 "Press enter to change key, then press key desired for the specified action.  Press ESC when done.
-";""
+";"Pulsa Intro y luego la tecla que quieras asignar a esta acción. Pulsa Esc al terminar.
+"
 "Press enter to change key, then press key desired for the specified action.  Press ESC when done.
-";""
+";"Pulsa Intro y luego la tecla que quieras asignar a esta acción. Pulsa Esc al terminar.
+"
 "Press enter to change key, then press key desired for the specified action.  Press ESC when done.
-";""
+";"Pulsa Intro y luego la tecla que quieras asignar a esta acción. Pulsa Esc al terminar.
+"
 "Press enter to change key, then press key desired for the specified action.  Press ESC when done.
-";""
+";"Pulsa Intro y luego la tecla que quieras asignar a esta acción. Pulsa Esc al terminar.
+"
 "Press enter to change key, then press key desired for the specified action.  Press ESC when done.
-";""
+";"Pulsa Intro y luego la tecla que quieras asignar a esta acción. Pulsa Esc al terminar.
+"
 "Press enter to change key, then press key desired for the specified action.  Press ESC when done.
-";""
+";"Pulsa Intro y luego la tecla que quieras asignar a esta acción. Pulsa Esc al terminar.
+"
 "Press enter to change key, then press key desired for the specified action.  Press ESC when done.
-";""
+";"Pulsa Intro y luego la tecla que quieras asignar a esta acción. Pulsa Esc al terminar.
+"
 "Press enter to change key, then press key desired for the specified action.  Press ESC when done.
-";""
+";"Pulsa Intro y luego la tecla que quieras asignar a esta acción. Pulsa Esc al terminar.
+"
 "Press enter to change key, then press key desired for the specified action.  Press ESC when done.
-";""
+";"Pulsa Intro y luego la tecla que quieras asignar a esta acción. Pulsa Esc al terminar.
+"
 "Press enter to change key, then press key desired for the specified action.  Press ESC when done.
-";""
+";"Pulsa Intro y luego la tecla que quieras asignar a esta acción. Pulsa Esc al terminar.
+"
 "Leave custom keyboard setup.
-";""
+";"Vuelve al menú anterior.
+"
 "VIDEO OPTIONS
-";""
+";"OPCIONES DE VÍDEO
+"
 "SHADOWS %sa
-";""
+";"SOMBRAS %sa
+"
 "ANIMATION %sa
-";""
+";"ANIMACIÓN %sa
+"
 "PALETTE ANIM %sa
-";""
+";"PALETA ANIM. %sa
+"
 "SNOW CHECKING %sa
-";""
+";"EVITAR NIEVE %sa
+"
 "SCREEN SHAKES %sa
-";""
+";"SACUDIDAS %sa
+"
 "MENUS %s
-";""
+";"MENÚS %s
+"
 "RESET TO DEFAULTa
-";""
+";"RESTABLECERa
+"
 "DONEa
-";""
+";"VOLVERa
+"
 "Turn robot shadows on and off.  Turn this off to improve the game's speed while in the arena.
-";""
+";"Activa o desactiva las sombras de los robots. Al quitarlas, el combate irá más fluido.
+"
 "Turn extra animation on and off.  If you turn this off, the game will run faster but won't look as detailled.
-";""
+";"Activa o desactiva las animaciones extra. Al quitarlas, el juego irá más fluido y se verá con menos detalle.
+"
 "This will turn off all palette animation:  lightening flashes, flame flicker, and the like.  Turn this off for faster play, or if your screen flickers.
-";""
+";"Desactiva los efectos de paleta, como los relámpagos y el parpadeo de las llamas, para mejorar la fluidez o evitar parpadeos.
+"
 "Turning this off will speed up palette animations, but may cause snow or flicker with some video cards.
-";""
+";"Si desactivas esta opción, la paleta se animará más rápido. Algunas tarjetas de vídeo pueden mostrar nieve o parpadeos.
+"
 "Turn this off to eliminate the screen 'shaking' when a character hits the wall, a character is thrown, etc.
-";""
+";"Desactiva esta opción para que la pantalla no se sacuda con los lanzamientos, los golpes contra la pared y otros impactos.
+"
 "Normal menus look nice but may be a little slow on some machines.  Changes will take place after leaving the menus.
-";""
+";"Los menús normales pueden ir lentos en algunos equipos. El cambio se aplica al salir de los menús.
+"
 "This will restore all video options to the default settings.
-";""
+";"Recupera los valores originales de las opciones de vídeo.
+"
 "Exit from this menu.
-";""
+";"Vuelve al menú anterior.
+"
 "LOW
 ";""
 "MEDIUM
@@ -1116,69 +1158,101 @@ PRESS ANY KEY TO CONTINUE
 "Exit SETUP.
 ";""
 "CONFIGURATION
-";""
+";"CONFIGURACIÓN
+"
 "PLAYER 1 INPUTa
-";""
+";"MANDO JUGADOR 1a
+"
 "PLAYER 2 INPUTa
-";""
+";"MANDO JUGADOR 2a
+"
 "VIDEO OPTIONSa
-";""
+";"OPCIONES DE VÍDEOa
+"
 "SOUND %sa
-";""
+";"SONIDO %sa
+"
 "MUSIC %sa
-";""
+";"MÚSICA %sa
+"
 "SOUND TEST %ia
-";""
+";"PRUEBA SONIDO %ia
+"
 "STEREO %sa
-";""
+";"ESTÉREO %sa
+"
 "DONEa
-";""
+";"VOLVERa
+"
 "NORMAL
-";""
+";"NORMAL
+"
 "REVERSED
-";""
+";"INVERTIDO
+"
 "Choose the control for player 1: keyboard or joystick.
-";""
+";"Elige teclado o joystick para el jugador 1.
+"
 "Choose the control for player 2: keyboard or joystick.
-";""
+";"Elige teclado o joystick para el jugador 2.
+"
 "Various options for visual effects and detail levels.
-";""
+";"Ajusta los efectos visuales y el nivel de detalle.
+"
 "Raise or lower the volume of all sound effects.  Press left or right to change.
-";""
+";"Ajusta el volumen de los efectos con izquierda y derecha.
+"
 "Raise or lower the volume of music.  Press left or right to change.
-";""
+";"Ajusta el volumen de la música con izquierda y derecha.
+"
 "SOUND EFFECTS TEST.  Press left and right to change sound effect, and enter to play it.
-";""
+";"Elige un efecto con izquierda y derecha y pulsa Intro para escucharlo.
+"
 "Switch stereo sound between left and right speakers.
-";""
+";"Intercambia los canales izquierdo y derecho del sonido estéreo.
+"
 "Leave CONFIGURATION.
-";""
+";"Vuelve al menú principal.
+"
 "CHOOSE INPUT DEVICE FOR PLAYER %i
-";""
+";"MANDO DEL JUGADOR %i
+"
 "RIGHT KEYBOARDa
-";""
+";"TECLADO DERECHOa
+"
 "LEFT KEYBOARDa
-";""
+";"TECLADO IZQUIERDOa
+"
 "CUSTOM KEYBOARDa
-";""
+";"TECLADO A MEDIDAa
+"
 "JOYSTICK 1a
-";""
+";"JOYSTICK 1a
+"
 "JOYSTICK 2a
-";""
+";"JOYSTICK 2a
+"
 "DONEa
-";""
+";"VOLVERa
+"
 "This will use the numeric keypad for movement, enter for punch, and right shift for kick.
-";""
+";"Usa el teclado numérico para moverte, Intro para dar puñetazos y Mayús derecha para dar patadas.
+"
 "This will set 'Q', 'W', and 'E' for jumping directions, 'A' and 'D' for left and right and 'Z', 'X', and 'C' for ducking.  TAB and CTRL control punching and kicking.
-";""
+";"Usa Q, W y E para saltar, A y D para moverte y Z, X y C para agacharte. Usa Tab para dar puñetazos y Ctrl para dar patadas.
+"
 "Invent your own keyboard settings.
-";""
+";"Asigna tus propias teclas.
+"
 "Use joystick 1.
-";""
+";"Usa el joystick 1.
+"
 "Use joystick 2.  This is only available if you have a special cable to connect two joysticks to your computer.
-";""
+";"Usa el joystick 2. Necesitas un cable especial para conectar dos joysticks al equipo.
+"
 "Leave without changing anything.
-";""
+";"Vuelve al menú anterior sin guardar cambios.
+"
 "ALUMINUM
 (EASY)
 ";""
@@ -1728,7 +1802,8 @@ STATISTICS
 "=
 ";""
 "BACK SPACE
-";""
+";"RETROCESO
+"
 "TAB
 ";""
 "Q
@@ -1756,7 +1831,8 @@ STATISTICS
 "]
 ";""
 "RETURN
-";""
+";"INTRO
+"
 "CTRL
 ";""
 "A
@@ -1783,7 +1859,8 @@ STATISTICS
 "`
 ";""
 "LEFT SHIFT
-";""
+";"MAYÚS IZQ.
+"
 "\\
 ";""
 "Z
@@ -1807,13 +1884,15 @@ STATISTICS
 "/
 ";""
 "RIGHT SHIFT
-";""
+";"MAYÚS DCHA.
+"
 "*
 ";""
 "ALT
 ";""
 "SPACE BAR
-";""
+";"ESPACIO
+"
 "
 ";""
 "F1
@@ -1841,33 +1920,44 @@ STATISTICS
 "
 ";""
 "UP LEFT ARROW
-";""
+";"FLECHA ARR. IZQ.
+"
 "UP ARROW
-";""
+";"FLECHA ARRIBA
+"
 "UP RIGHT ARROW
-";""
+";"FLECHA ARR. DCHA.
+"
 "-
 ";""
 "LEFT ARROW
-";""
+";"FLECHA IZQ.
+"
 "5
 ";""
 "RIGHT ARROW
-";""
+";"FLECHA DCHA.
+"
 "+
 ";""
 "DOWN LEFT ARROW
-";""
+";"FLECHA AB. IZQ.
+"
 "DOWN ARROW
-";""
+";"FLECHA ABAJO
+"
 "DOWN RIGHT ARROW
-";""
+";"FLECHA AB. DCHA.
+"
 "INSERT
-";""
+";"INSERTAR
+"
 "DELETE
-";""
+";"SUPRIMIR
+"
 "SYS REQ
-";""
+";"PET. SISTEMA
+"
 "
 ";""
 "

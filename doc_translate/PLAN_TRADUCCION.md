@@ -8,7 +8,7 @@ El objetivo es jugar al original de DOS en español de España. La primera pasad
 | --- | --- | --- |
 | 0. Preparación | Identificar la versión y el origen de la instalación, registrar las huellas de los archivos, preparar una copia de trabajo y hacer un inventario por recurso y pantalla. | La copia arranca en DOSBox y hay un mapa inicial de los textos, con los de origen incierto marcados para investigar. |
 | 1. Prueba técnica | Compilar el catálogo CSV en un `ENGLISH.DAT` de prueba. Preparar una variante con menús y una página corta de ayuda para probar el formato y los caracteres españoles en las dos fuentes. | Una reconstrucción sin cambios coincide byte a byte. El usuario comprueba la variante en pantalla y se verifica la restauración del original en la copia. Queda registrada la correspondencia entre caracteres, bytes y glifos. |
-| 2. Interfaz y combate | Traducir menús, opciones, selección de piloto y robot, biografías del selector, mensajes de combate, rótulos dibujados en sprites como «Round» y «FIGHT», resultados y marcadores visibles. Fijar el glosario con este primer lote. | Se recorren los menús y se juega una partida hasta los resultados. Se revisan cortes, alineación, indicadores, valores variables y los rótulos al inicio de cada asalto. |
+| 2. Interfaz y combate | Traducir menús, opciones, selección de piloto y robot, biografías del selector, mensajes de combate, rótulos dibujados en sprites como «Round», «FIGHT» y «You win», resultados y marcadores visibles. Fijar el glosario con este primer lote. | Se recorren los menús y se juega una partida hasta los resultados. Se revisan cortes, alineación, indicadores, valores variables y los rótulos al inicio del asalto y al anunciar el resultado. |
 | 3. Ayuda y controles | Traducir la ayuda integrada, instrucciones, movimientos y consejos. | Se revisan todas las páginas en pantalla, con sus saltos de línea, formato y referencias a teclas. |
 | 4. Arcade y narrativa | Traducir los diálogos, las noticias y los finales que aparezcan durante el modo arcade. | Se comprueban las variantes accesibles y se registra cómo activar cada escena. Las que queden sin reproducir figuran como pendientes. |
 | 5. Torneos | Traducir selección, taller, mejoras, avisos, descripciones, diálogos y desenlaces de los cuatro torneos. Revisar qué cadenas proceden de los `.TRN`. | Se verifica el flujo de inscripción, combate y guardado y carga en cada torneo, con partidas nuevas y partidas previas de prueba cuando proceda. |
@@ -34,21 +34,23 @@ Codex traduce el catálogo, prepara cada versión jugable y documenta las pantal
 
 ## Primer lote de la fase 2
 
-El lote añadió 91 traducciones a la copia de prueba. La captura del selector confirmó los títulos y atributos en castellano y mostró la biografía de Crystal en inglés. La actualización incorpora las diez biografías del selector y el texto auxiliar del jefe. La compilación verificó la reconstrucción del archivo de idioma. Queda pendiente cotejar los textos nuevos en DOSBox.
+El lote añadió 91 traducciones a la copia de prueba. La captura del selector confirmó los títulos y atributos en castellano y mostró la biografía de Crystal en inglés. La actualización incorpora las diez biografías del selector y el texto auxiliar del jefe. La compilación verificó la reconstrucción del archivo de idioma. El usuario confirmó en DOSBox que se leen bien las diez biografías del selector.
 
 La [captura del selector](../capturas_translate/Captura%20de%20pantalla%202026-12-06%20181732.png) sirvió para estimar cinco líneas por biografía. La [captura de Crystal contra Christian](../capturas_translate/Captura%20de%20pantalla%202026-12-06%20182145.png) permitió cotejar las entradas 752 y 903 del diálogo previo al combate. Su traducción corresponde a la fase 4.
 
+- **OPCIONES DE JUEGO.** La captura del 7 de diciembre mostró recortes en velocidad, modo de combate y potencia. Se acortaron a «RITMO», «MODO» y «DAÑO 1/2». El usuario confirmó en DOSBox que el menú corregido se ve bien.
+- **CONFIGURACIÓN.** El usuario comprobó el menú, las opciones de vídeo y la asignación de teclas. Confirmó que «TECLADO A MEDIDA» cabe en el selector del jugador 1 tras acortar el rótulo.
 - **OPCIONES DE JUEGO → OPCIONES AVANZADAS.** Revisar rótulos, valores y descripciones, sobre todo las opciones con porcentajes y el número de asaltos.
-- **UN JUGADOR → ELIGE PILOTO → ELIGE ROBOT.** Recorrer los diez pilotos y comprobar que las biografías caben en el recuadro. Revisar la selección de robot y el aviso de entrada en la arena. Durante el combate, pulsar Esc para comprobar la pausa y las confirmaciones. Al terminar el asalto, revisar golpes, combos y bonificaciones.
+- **UN JUGADOR → ELIGE PILOTO → ELIGE ROBOT.** Revisar la selección de robot y el aviso de entrada en la arena. Durante el combate, pulsar Esc para comprobar la pausa y las confirmaciones. El usuario dio por correctos los avisos y las bonificaciones de combate.
 - **CLASIFICACIÓN.** Revisar que las columnas coincidan con los datos y que se vea el indicador de página.
 
-El glosario inicial usa «piloto» para *pilot*, «robot» para *robot*, «asalto» para *round*, «agarre» para *throw*, «derribo» para *knock down*, «vitalidad» para *vitality* y «clasificación» para *scoreboard*. Quedan por completar los submenús de configuración y por revisar los avisos restantes, los resultados y el recorrido completo en DOSBox.
+El glosario inicial usa «piloto» para *pilot*, «robot» para *robot*, «asalto» para *round*, «agarre» para *throw*, «derribo» para *knock down*, «vitalidad» para *vitality* y «clasificación» para *scoreboard*. El usuario observó que los puntos usan coma como separador de miles. Queda localizar el formato numérico de la puntuación y revisar el recorrido hasta resultados.
 
 ## Rótulos de combate dibujados en sprites
 
-- Localizar el recurso, la animación y los fotogramas de «Round» y «FIGHT», observados por el usuario al iniciar un asalto. Registrar si el número del asalto forma parte del sprite o se dibuja aparte, y qué arenas y modos comparten el recurso.
-- Extraer los sprites, preparar versiones con «ASALTO» y «¡LUCHA!» como propuestas iniciales y reinsertarlas en la copia de prueba. Conservar la paleta, la transparencia, la posición y la duración de la animación. Si el texto exige cambiar las dimensiones, comprobar que cabe y mantiene su alineación.
-- Verificar en DOSBox el primer asalto y uno posterior, incluida la numeración, la legibilidad y el momento de aparición. Comprobar la secuencia en cada variante de recurso localizada y registrar los archivos modificados para incluirlos en la compilación, la entrega y la restauración.
+- **ASALTO** se aplicó a las cinco arenas y el usuario confirmó que se ve bien en DOSBox tras ajustar los colores. La animación 7 aporta el número por separado.
+- **FIGHT**, **YOU WIN**, **YOU LOSE** y **READY** están localizados. Queda preparar sus versiones en castellano y comprobar la secuencia en DOSBox. Para **READY**, probar un combate a un solo asalto. Para **YOU LOSE**, comprobar cuándo aparece en DOS.
+- Conservar la transparencia, la posición, la duración y los colores del rótulo original. El procedimiento actual está en la [investigación técnica](INVESTIGACION_TRADUCCION.md#rótulos-gráficos-de-combate). Incorporar los recursos gráficos al procedimiento de entrega y restauración en la fase final.
 - En la fase 6, inventariar los demás rótulos dibujados que sigan en inglés y registrar su pantalla, recurso y estado.
 
 ## Criterios de traducción y revisión

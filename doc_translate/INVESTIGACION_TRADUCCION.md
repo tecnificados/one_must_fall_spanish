@@ -41,15 +41,41 @@ El volcado inglés muestra comandos de tamaño, ancho, color y espaciado. Manten
 
 [restore.bat](../restore.bat) copia `ENGLISH.DAT`, `GRAPHCHR.DAT` y `CHARSMAL.DAT` desde la raíz a `prueba_translate/` y compara cada destino byte a byte. El usuario verificó que el menú volvió a mostrar «QUIT». [backToTheTranslation.bat](../backToTheTranslation.bat) ejecuta el compilador con Python 3. Se comprobó que la recompilación reprodujo los tres recursos traducidos y que la entrada 257 volvió a contener `SALIRa`.
 
-El lote de la fase 2 ocupa 92.122 bytes y se verificó que el resultado de compilar el catálogo coincide byte a byte con `prueba_translate/ENGLISH.DAT`. Las biografías del selector están en las entradas 135 a 144 y se ajustaron a un máximo estimado de cinco líneas a partir de la captura de Crystal. La entrada 145 es un texto auxiliar del jefe. En la pantalla VS., la captura de Crystal contra Christian permitió identificar los parlamentos 752 y 903.
+El lote de la fase 2 ocupa 91.909 bytes y se verificó que el resultado de compilar el catálogo coincide byte a byte con `prueba_translate/ENGLISH.DAT`. Las biografías del selector están en las entradas 135 a 144 y se ajustaron a un máximo estimado de cinco líneas a partir de la captura de Crystal. La entrada 145 es un texto auxiliar del jefe. En la pantalla VS., la captura de Crystal contra Christian permitió identificar los parlamentos 752 y 903.
 
 Huellas SHA-256 de los recursos de la copia de prueba con el lote actual.
 
 | Archivo en `prueba_translate/` | SHA-256 |
 | --- | --- |
-| `ENGLISH.DAT` | `B09D19A8DD1C146764086512CF77AD62ADBE9CB9005E151A6B9DADB8A0206B21` |
+| `ENGLISH.DAT` | `DFB8DE60345383D551A147CADDF143D94B13A7E6BB69FD2EDEDAAE5B58CF4B39` |
 | `GRAPHCHR.DAT` | `EB71FE2751C4C6C83C207A7811D039A28E20AACC06883A315035A1D567592473` |
 | `CHARSMAL.DAT` | `C5091EA0CB3218704E596701BE6650C73CEB6571B0FDA14B35C1FBD614ACE4BC` |
+
+## Rótulos gráficos de combate
+
+Los archivos originales `ARENA0.BK` a `ARENA4.BK` contienen los mismos bloques de animación 6 a 11. Se comprobó recorriendo la tabla de offsets y comparando los bloques byte a byte tras excluir el puntero al bloque siguiente. OpenOMF identifica el 6 como Round, el 7 como número de asalto, el 8 como You lose, el 9 como You win, el 10 como FIGHT y el 11 como READY para combates a un solo asalto. Queda verificar en DOSBox la aparición de You lose y READY. [Formato BK](https://www.omf2097.com/wiki/doku.php?id=openomf:bk) · [Código de arena de OpenOMF](https://raw.githubusercontent.com/omf2097/openomf/master/src/game/scenes/arena.c)
+
+La animación 6 contiene un fotograma de 112 × 28 píxeles. El usuario editó el PNG de **ASALTO** y verificó el resultado en DOSBox en las cinco arenas. La primera importación podía escoger índices de color reservados a la arena, incluido el intervalo `0x60–0x9F` que cambia en el desierto. El conversor limita ahora la importación a los índices visibles del fotograma original. Mantiene sus dimensiones, la posición y la temporización, y actualiza los punteros posteriores cuando cambia el tamaño de los datos. Se verificó la ida y vuelta sin edición byte a byte en las cinco arenas y se comprobó que la edición afecta únicamente al fotograma 6 y a los punteros necesarios. [Paletas de OMF](https://www.omf2097.com/wiki/doku.php?id=openomf:palettes)
+
+Desde la raíz, instala Pillow y exporta el fotograma original si necesitas volver a editarlo.
+
+```powershell
+python -m pip install Pillow
+python doc_translate/convertir_asalto.py exportar ARENA0.BK ROUND.png
+```
+
+Guarda el PNG editado como `ASALTO.png`, con transparencia y las mismas dimensiones. Genera los cinco archivos con nombres de salida nuevos. El conversor exige rutas de salida que no existan.
+
+```powershell
+foreach ($arena in 0..4) {
+    python doc_translate/convertir_asalto.py importar "ARENA$arena.BK" ASALTO.png "ARENA$arena-ASALTO.BK"
+    if ($LASTEXITCODE -ne 0) { break }
+}
+```
+
+Con DOSBox cerrado, instala cada archivo generado en `prueba_translate/` con el nombre original de la arena. Los BAT gestionan el idioma y las fuentes. Si quieres restaurar **ROUND**, repón los cinco `ARENA*.BK` desde la raíz en la copia de prueba.
+
+Las entradas 201 a 206 de `ENGLISH.DAT` contienen los rótulos de avisos y bonificaciones. Queda identificar el código que convierte el valor numérico de los puntos en texto con comas.
 
 ## Recursos complementarios
 
